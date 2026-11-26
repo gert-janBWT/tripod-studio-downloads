@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "product": "studio",
+  "edition": "standalone",
+  "channel": "preview",
+  "platform": "win32",
+  "arch": "x64",
+  "release": null
+}

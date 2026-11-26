@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "product": "accounts",
+  "edition": "accounts",
+  "channel": "stable",
+  "platform": "win32",
+  "arch": "x64",
+  "release": null
+}
