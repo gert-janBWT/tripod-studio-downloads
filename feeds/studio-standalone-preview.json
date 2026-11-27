@@ -6,12 +6,22 @@
   "platform": "win32",
   "arch": "x64",
   "release": {
-    "version": "0.5.91",
-    "windowsVersion": "0.5.91.0",
+    "version": "0.5.93",
+    "windowsVersion": "0.5.93.0",
     "trust": "unsigned-preview",
-    "sha256": "577920407ef27427484fa67a00ade6d026f6497f0e128cc27e4fc3d782b58fae",
-    "size": 210830212,
-    "notes": "Adds Attach to all connected blocks for Notes blocks, preserving existing notes and supporting Undo. Standalone Studio: no Accounts login required. The empty-notes button fix is reserved for the next version.",
-    "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/studio-standalone-0.5.91/studio-standalone-0.5.91-win-x64.exe"
+    "sha256": "2b616b28e5bc57c7c21f7e6dacb0a2b2e3ce7e0608291d39d95fd5155e0fda6e",
+    "size": 210842337,
+    "notes": "",
+    "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/studio-standalone-0.5.93/studio-standalone-0.5.93-win-x64.exe",
+    "patches": [
+      {
+        "kind": "patch",
+        "baseVersion": "0.5.92",
+        "baseManifestSHA256": "8b9b8688a7773daa94572e29bb5df690d7c358e5ac0e11cf01f270a5feb72a10",
+        "sha256": "48c6f9f853242a469cc600e13ee0f20c10ec76fd935e388d54ba076f69cbd006",
+        "size": 631998,
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/studio-standalone-0.5.93/studio-standalone-0.5.93-from-0.5.92-patch-win-x64.exe"
+      }
+    ]
   }
 }
