@@ -6,21 +6,21 @@
   "platform": "win32",
   "arch": "x64",
   "release": {
-    "version": "0.5.95",
-    "windowsVersion": "0.5.95.0",
+    "version": "0.5.96",
+    "windowsVersion": "0.5.96.0",
     "trust": "unsigned-preview",
-    "sha256": "a50886d42114102324e56e75939149cd92def36399bd55cb138457894e03d644",
-    "size": 210842391,
+    "sha256": "f3e2d2a488e0867acb7e19a38ff3a6137717c78f951f614485521797da440b1d",
+    "size": 210842373,
     "notes": "",
-    "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/studio-standalone-0.5.95/studio-standalone-0.5.95-win-x64.exe",
+    "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/studio-standalone-0.5.96/studio-standalone-0.5.96-win-x64.exe",
     "patches": [
       {
         "kind": "patch",
-        "baseVersion": "0.5.94",
-        "baseManifestSHA256": "52d0aa8528e32af0da6d4fb491be540fd2e010213cbd72037567e0f13e57cffb",
-        "sha256": "69f880c7b63876309d673cdc54465e0ba4583cc661d94a726e7382abf4618fde",
-        "size": 3350424,
-        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/studio-standalone-0.5.95/studio-standalone-0.5.95-from-0.5.94-patch-win-x64.exe"
+        "baseVersion": "0.5.95",
+        "baseManifestSHA256": "92e388c90bcfe2b93196e7c823024b251ad9a01f51bb0dc679520c9773d11a45",
+        "sha256": "4ab1597b58d3fc7c5e61f4a1bd212325cd11c711b5e86ec36b056c76302a113c",
+        "size": 3303329,
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/studio-standalone-0.5.96/studio-standalone-0.5.96-from-0.5.95-patch-win-x64.exe"
       }
     ]
   }
