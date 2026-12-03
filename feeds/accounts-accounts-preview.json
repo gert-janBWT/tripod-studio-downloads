@@ -5,5 +5,23 @@
   "channel": "preview",
   "platform": "win32",
   "arch": "x64",
-  "release": null
+  "release": {
+    "version": "0.6.101",
+    "windowsVersion": "0.6.101.0",
+    "trust": "unsigned-preview",
+    "sha256": "9ace61e84fe4eaf91c51a7a4f239d4581b397d3b8a9fddd731e7d71e86a83da1",
+    "size": 212593731,
+    "notes": "",
+    "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/accounts-accounts-0.6.101/accounts-accounts-0.6.101-win-x64.exe",
+    "patches": [
+      {
+        "kind": "patch",
+        "baseVersion": "0.6.100",
+        "baseManifestSHA256": "dcd6e1e8014c7140e5901d404bee044b8f5994663c3cec8dd579e8a69399acaf",
+        "sha256": "2e48d30f7f555444232aacee96e022d2f0565c8fe27659b25b969ca5b1b77fc7",
+        "size": 1942469,
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/accounts-accounts-0.6.101/accounts-accounts-0.6.101-from-0.6.100-patch-win-x64.exe"
+      }
+    ]
+  }
 }
