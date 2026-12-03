@@ -6,21 +6,21 @@
   "platform": "win32",
   "arch": "x64",
   "release": {
-    "version": "0.6.101",
-    "windowsVersion": "0.6.101.0",
+    "version": "0.6.102",
+    "windowsVersion": "0.6.102.0",
     "trust": "unsigned-preview",
-    "sha256": "9ace61e84fe4eaf91c51a7a4f239d4581b397d3b8a9fddd731e7d71e86a83da1",
-    "size": 212593731,
+    "sha256": "7de82c543b18226f2f51d864da5aaf62b09cf7a58d51df5b6f2b5314a46312f2",
+    "size": 212598806,
     "notes": "",
-    "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/accounts-accounts-0.6.101/accounts-accounts-0.6.101-win-x64.exe",
+    "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/accounts-accounts-0.6.102/accounts-accounts-0.6.102-win-x64.exe",
     "patches": [
       {
         "kind": "patch",
-        "baseVersion": "0.6.100",
-        "baseManifestSHA256": "dcd6e1e8014c7140e5901d404bee044b8f5994663c3cec8dd579e8a69399acaf",
-        "sha256": "2e48d30f7f555444232aacee96e022d2f0565c8fe27659b25b969ca5b1b77fc7",
-        "size": 1942469,
-        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/accounts-accounts-0.6.101/accounts-accounts-0.6.101-from-0.6.100-patch-win-x64.exe"
+        "baseVersion": "0.6.101",
+        "baseManifestSHA256": "db76f195645de474c30968e957576381f96053e631db57ee2a95785cbdddbfac",
+        "sha256": "578edb8b06f55c9ecf67bff5e1bf6719e2703ae658246da6c0b3cd81db40376f",
+        "size": 1947626,
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/accounts-accounts-0.6.102/accounts-accounts-0.6.102-from-0.6.101-patch-win-x64.exe"
       }
     ]
   }
