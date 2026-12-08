@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "product": "demolition",
+  "edition": "demolition",
+  "channel": "preview",
+  "platform": "win32",
+  "arch": "x64",
+  "release": {
+    "version": "0.1.22",
+    "windowsVersion": "0.1.22.0",
+    "trust": "unsigned-preview",
+    "size": 0,
+    "sha256": "",
+    "notes": "Manage Manager, Action coordinator and Company contact independently. Coordinator permissions stay with the granting company. Return to Publisher now survives a restart. Removed bulk employee moves and restored contrast on Save billing details.\n",
+    "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.1.22/demolition-demolition-0.1.22-win-x64.exe",
+    "patches": [
+      {
+        "baseVersion": "0.1.20",
+        "baseManifestSHA256": "1806b19812622a4c66eac53e19552141205187363928e8a85a8ce63167e368d2",
+        "kind": "patch",
+        "sha256": "d877683eb289d74c6f6fbeecce05ca3e10f25988ab1d98b67741cf1ac36ed54a",
+        "size": 386645,
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.1.22/demolition-demolition-0.1.22-from-0.1.20-patch-win-x64.exe"
+      },
+      {
+        "baseVersion": "0.1.21",
+        "baseManifestSHA256": "b4788b4a910e8aafa14a96250d6c351f5a7d7af0bfb909782bc5b32eee9ab89a",
+        "kind": "patch",
+        "sha256": "ebad0237f3946b5166a8fcb34e8046e10556d86e3ccf1e828fea49c2b13943e5",
+        "size": 373012,
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.1.22/demolition-demolition-0.1.22-from-0.1.21-patch-win-x64.exe"
+      }
+    ]
+  }
+}

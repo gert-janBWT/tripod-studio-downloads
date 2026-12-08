@@ -1,0 +1,28 @@
+name: Publish approved Demolition d.1.022 once
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/publish-demolition022.yml'
+      - 'release-input/d022/**'
+permissions:
+  contents: read
+jobs:
+  publish:
+    if: github.repository == 'gert-janBWT/tripod-studio-downloads' && github.event.head_commit.message == 'Publish approved Demolition d.1.022 once'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Install packaging tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq nsis p7zip-full python3-pefile
+      - name: Verify payload, publish d.1.022 and update only Demolition v2
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: /usr/bin/python3 release-input/d022/publish.py
