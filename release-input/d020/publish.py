@@ -49,6 +49,7 @@ def main():
   if p.is_file():lines.append('Delete "$INSTDIR\\'+str(p.relative_to(payload)).replace('/','\\').replace('$','$$')+'"')
  for p in sorted((p for p in payload.rglob('*') if p.is_dir()),key=lambda p:len(p.parts),reverse=True):lines.append('RMDir "$INSTDIR\\'+str(p.relative_to(payload)).replace('/','\\').replace('$','$$')+'"')
  deletes.write_text('\n'.join(lines)+'\n')
+ shutil.copyfile(payload/'App/resources/app/explosion.ico',ROOT/'explosion.ico')
  subprocess.run(['makensis','-V2','-DPAYLOAD='+str(payload),'-DOUTPUT='+str(installer),'-DUNINSTALL_FILES='+str(deletes),str(ROOT/'installer.nsi')],check=True)
  check=work/'verify-full';extract(installer,check);verify(check,target);assert (check/INVENTORY).read_bytes()==(payload/INVENTORY).read_bytes()
  import pefile
