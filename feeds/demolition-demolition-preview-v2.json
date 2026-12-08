@@ -6,12 +6,12 @@
   "platform": "win32",
   "arch": "x64",
   "release": {
-    "version": "0.1.14",
-    "windowsVersion": "0.1.14.0",
+    "version": "0.1.15",
+    "windowsVersion": "0.1.15.0",
     "trust": "unsigned-preview",
-    "sha256": "88244da342616129abd8d039c050b430c42a7b853e654d3d0f220c41c111db92",
-    "size": 6417145,
-    "notes": "Demolition d.1.014: drag a Trio into a specific gap between barriers, preview the new blocks and highlight only that gap. Barriers and their causal/action links stay before or after the new Event according to your drop. Crowded insertions make space automatically, long placement messages wrap, and horizontal compaction no longer lengthens an adequately spaced core connection. This 6.4 MB update migrates d.1.012/013 to changed-file updates without downloading the Electron runtime. Accounts, diagrams and action-register data are retained.\n",
-    "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.1.14/demolition-demolition-0.1.14-win-x64.exe"
+    "sha256": "1271dcfc5128a76c1fb7088abd421490e1d6b4b3902459fb741d08efef667f22",
+    "size": 6609484,
+    "notes": "Demolition d.1.015 fixes the small-update installation failure in d.1.014. The migration selects the correct installed-version folder without a PowerShell automatic-variable collision. Includes all d.1.014 Trio insertion and compaction improvements. This 6.6 MB package updates d.1.012, d.1.013 or d.1.014 directly; accounts, diagrams and action-register data are retained.\n",
+    "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.1.15/demolition-demolition-0.1.15-win-x64.exe"
   }
 }
