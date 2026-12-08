@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "product": "demolition",
+  "edition": "demolition",
+  "channel": "preview",
+  "platform": "win32",
+  "arch": "x64",
+  "release": {
+    "version": "0.1.20",
+    "windowsVersion": "0.1.20.0",
+    "trust": "unsigned-preview",
+    "size": 0,
+    "sha256": "",
+    "notes": "Demolition d.1.020 unifies the Account and diagram Action forms, adds yellow underlying-cause and black barrier markers, and remembers Dark mode and Show grid per account. The diagram Action form now scrolls independently of its list, keeps its buttons visible, and fills an empty Problem from one linked underlying cause.\n",
+    "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.1.20/demolition-demolition-0.1.20-win-x64.exe",
+    "patches": [
+      {
+        "baseVersion": "0.1.19",
+        "baseManifestSHA256": "3511c569aaa8a3aa783b08dbf9e370ad186a74b9d9c4357f63318e15b3abc0eb",
+        "kind": "patch",
+        "sha256": "1cd09f66906c5f8da9b46eb01d20c64163343fa6f6ce5fc8e30c0ff2550dc458",
+        "size": 412264,
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.1.20/demolition-demolition-0.1.20-from-0.1.19-patch-win-x64.exe"
+      }
+    ]
+  }
+}
