@@ -6,21 +6,21 @@
   "platform": "win32",
   "arch": "x64",
   "release": {
-    "version": "0.1.16",
-    "windowsVersion": "0.1.16.0",
+    "version": "0.1.18",
+    "windowsVersion": "0.1.18.0",
     "trust": "unsigned-preview",
-    "sha256": "2f36131170bfebff1bc6f22e709e7c6282606c3ef9957ffd59f707d5d9431f2d",
-    "size": 213029997,
-    "notes": "Demolition d.1.016: Trio insertion opens space by moving the whole downstream side together, including its Objects, barriers, causal paths and connected Notes. New blocks keep standard Trio spacing and existing row alignment. The preview shows one proposed position per block and matches the committed result. Gap-based barrier splitting and Undo/Redo are preserved. Includes a 3.3 MB changed-file patch from d.1.015.\n",
-    "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.1.16/demolition-demolition-0.1.16-win-x64.exe",
+    "sha256": "c59c3819058ba475af9f742143824d1c4a254833ef7b4270dde638b401a8515b",
+    "size": 213066359,
+    "notes": "Demolition d.1.018: Connect a real action register file; company-wide and personal action tabs; deadline colour strips and completed actions at the bottom. Simplified action editor with linked-element picker, desired outcome, deadline-limited tasks, completion/review and cancellation fields. Self-assignment is accepted immediately. Source files open with linked elements selected. Trio insertion shows only the selected gap highlight. Small 4.76 MB changed-file update from d.1.016.\n",
+    "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.1.18/demolition-demolition-0.1.18-win-x64.exe",
     "patches": [
       {
         "kind": "patch",
-        "baseVersion": "0.1.15",
-        "baseManifestSHA256": "e542a57f19754055056b28bcb5a8bb4e651919723c356a5ee30cb37180ed36f1",
-        "sha256": "578f4c2093dc72396476f57a2005e9928c771f8441b18a0faccaed6e2e28e7f8",
-        "size": 3339375,
-        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.1.16/demolition-demolition-0.1.16-from-0.1.15-patch-win-x64.exe"
+        "baseVersion": "0.1.16",
+        "baseManifestSHA256": "9447e47d063dcc35e2f58335d8d2fc768cbaa16ff17a14e2e790d76df894be4b",
+        "sha256": "471d966068d5828a64e722672f201a03918b7a01be891720947565731419b3a0",
+        "size": 4755089,
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.1.18/demolition-demolition-0.1.18-from-0.1.16-patch-win-x64.exe"
       }
     ]
   }
