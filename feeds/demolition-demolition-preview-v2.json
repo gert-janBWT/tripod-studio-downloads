@@ -6,21 +6,29 @@
   "platform": "win32",
   "arch": "x64",
   "release": {
-    "version": "0.1.21",
-    "windowsVersion": "0.1.21.0",
+    "version": "0.1.22",
+    "windowsVersion": "0.1.22.0",
     "trust": "unsigned-preview",
-    "size": 213072803,
-    "sha256": "8cedd68190f9ed150f3bc7323ea1bf8c75af473f3fd3cddc13e80ec1835eb4f1",
-    "notes": "Publishers can create private licence groups with separate recipient accounts. Shared registers default to showing employees their own incoming and outgoing actions. Managers and action coordinators can enable the full company view. Includes the manager Billing and VAT shortcut and Actions dialog styling.\n",
-    "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.1.21/demolition-demolition-0.1.21-win-x64.exe",
+    "size": 213073923,
+    "sha256": "9c53026bba682fa65243e9bb55ea43986e5e74fd41a8806b56c8ba088184d36e",
+    "notes": "Manage Manager, Action coordinator and Company contact independently. Coordinator permissions stay with the granting company. Return to Publisher now survives a restart. Removed bulk employee moves and restored contrast on Save billing details.\n",
+    "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.1.22/demolition-demolition-0.1.22-win-x64.exe",
     "patches": [
       {
         "baseVersion": "0.1.20",
         "baseManifestSHA256": "1806b19812622a4c66eac53e19552141205187363928e8a85a8ce63167e368d2",
         "kind": "patch",
-        "sha256": "76bf4c7a472949cfed3beac259467b70d5a02dcc419dab6b6d9d508fd33d0f26",
-        "size": 383339,
-        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.1.21/demolition-demolition-0.1.21-from-0.1.20-patch-win-x64.exe"
+        "sha256": "d877683eb289d74c6f6fbeecce05ca3e10f25988ab1d98b67741cf1ac36ed54a",
+        "size": 386645,
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.1.22/demolition-demolition-0.1.22-from-0.1.20-patch-win-x64.exe"
+      },
+      {
+        "baseVersion": "0.1.21",
+        "baseManifestSHA256": "b4788b4a910e8aafa14a96250d6c351f5a7d7af0bfb909782bc5b32eee9ab89a",
+        "kind": "patch",
+        "sha256": "ebad0237f3946b5166a8fcb34e8046e10556d86e3ccf1e828fea49c2b13943e5",
+        "size": 373012,
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.1.22/demolition-demolition-0.1.22-from-0.1.21-patch-win-x64.exe"
       }
     ]
   }
