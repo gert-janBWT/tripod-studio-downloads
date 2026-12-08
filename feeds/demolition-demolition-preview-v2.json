@@ -6,12 +6,22 @@
   "platform": "win32",
   "arch": "x64",
   "release": {
-    "version": "0.1.15",
-    "windowsVersion": "0.1.15.0",
+    "version": "0.1.16",
+    "windowsVersion": "0.1.16.0",
     "trust": "unsigned-preview",
-    "sha256": "1271dcfc5128a76c1fb7088abd421490e1d6b4b3902459fb741d08efef667f22",
-    "size": 6609484,
-    "notes": "Demolition d.1.015 fixes the small-update installation failure in d.1.014. The migration selects the correct installed-version folder without a PowerShell automatic-variable collision. Includes all d.1.014 Trio insertion and compaction improvements. This 6.6 MB package updates d.1.012, d.1.013 or d.1.014 directly; accounts, diagrams and action-register data are retained.\n",
-    "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.1.15/demolition-demolition-0.1.15-win-x64.exe"
+    "sha256": "2f36131170bfebff1bc6f22e709e7c6282606c3ef9957ffd59f707d5d9431f2d",
+    "size": 213029997,
+    "notes": "Demolition d.1.016: Trio insertion opens space by moving the whole downstream side together, including its Objects, barriers, causal paths and connected Notes. New blocks keep standard Trio spacing and existing row alignment. The preview shows one proposed position per block and matches the committed result. Gap-based barrier splitting and Undo/Redo are preserved. Includes a 3.3 MB changed-file patch from d.1.015.\n",
+    "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.1.16/demolition-demolition-0.1.16-win-x64.exe",
+    "patches": [
+      {
+        "kind": "patch",
+        "baseVersion": "0.1.15",
+        "baseManifestSHA256": "e542a57f19754055056b28bcb5a8bb4e651919723c356a5ee30cb37180ed36f1",
+        "sha256": "578f4c2093dc72396476f57a2005e9928c771f8441b18a0faccaed6e2e28e7f8",
+        "size": 3339375,
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.1.16/demolition-demolition-0.1.16-from-0.1.15-patch-win-x64.exe"
+      }
+    ]
   }
 }
