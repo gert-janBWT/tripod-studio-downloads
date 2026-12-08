@@ -6,21 +6,21 @@
   "platform": "win32",
   "arch": "x64",
   "release": {
-    "version": "0.1.19",
-    "windowsVersion": "0.1.19.0",
+    "version": "0.1.20",
+    "windowsVersion": "0.1.20.0",
     "trust": "unsigned-preview",
-    "sha256": "fb80acb12f9e32ded6f5d5a53a0dd86b9b3ff9b89bf2306ab22f52ee587c1e80",
-    "size": 213066982,
-    "notes": "Demolition d.1.019 restores direct opening of the populated demo diagrams. Samples use the latest connected-register actions and select their linked blocks. Real saved diagrams retain their normal file checks. Small 3.51 MB patch from d.1.018.\n",
-    "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.1.19/demolition-demolition-0.1.19-win-x64.exe",
+    "size": 213069417,
+    "sha256": "7a046b22fd7469ee5f1722a4f6f11e8522cec3c053fc7906dbd7a233eec57d48",
+    "notes": "Demolition d.1.020 unifies the Account and diagram Action forms, adds yellow underlying-cause and black barrier markers, and remembers Dark mode and Show grid per account. The diagram Action form now scrolls independently of its list, keeps its buttons visible, and fills an empty Problem from one linked underlying cause.\n",
+    "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.1.20/demolition-demolition-0.1.20-win-x64.exe",
     "patches": [
       {
+        "baseVersion": "0.1.19",
+        "baseManifestSHA256": "3511c569aaa8a3aa783b08dbf9e370ad186a74b9d9c4357f63318e15b3abc0eb",
         "kind": "patch",
-        "baseVersion": "0.1.18",
-        "baseManifestSHA256": "acffa07f0c98b8889e1616e66f2c63ca4a8192932803c99ff62cf440a05905c0",
-        "sha256": "72ea9046ae155ab6a7fdc2fb0de5f8def5fd5f5a59b29fa1c0e353d58feee4bb",
-        "size": 3510984,
-        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.1.19/demolition-demolition-0.1.19-from-0.1.18-patch-win-x64.exe"
+        "sha256": "1cd09f66906c5f8da9b46eb01d20c64163343fa6f6ce5fc8e30c0ff2550dc458",
+        "size": 412264,
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.1.20/demolition-demolition-0.1.20-from-0.1.19-patch-win-x64.exe"
       }
     ]
   }
