@@ -6,21 +6,21 @@
   "platform": "win32",
   "arch": "x64",
   "release": {
-    "version": "0.1.18",
-    "windowsVersion": "0.1.18.0",
+    "version": "0.1.19",
+    "windowsVersion": "0.1.19.0",
     "trust": "unsigned-preview",
-    "sha256": "c59c3819058ba475af9f742143824d1c4a254833ef7b4270dde638b401a8515b",
-    "size": 213066359,
-    "notes": "Demolition d.1.018: Connect a real action register file; company-wide and personal action tabs; deadline colour strips and completed actions at the bottom. Simplified action editor with linked-element picker, desired outcome, deadline-limited tasks, completion/review and cancellation fields. Self-assignment is accepted immediately. Source files open with linked elements selected. Trio insertion shows only the selected gap highlight. Small 4.76 MB changed-file update from d.1.016.\n",
-    "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.1.18/demolition-demolition-0.1.18-win-x64.exe",
+    "sha256": "fb80acb12f9e32ded6f5d5a53a0dd86b9b3ff9b89bf2306ab22f52ee587c1e80",
+    "size": 213066982,
+    "notes": "Demolition d.1.019 restores direct opening of the populated demo diagrams. Samples use the latest connected-register actions and select their linked blocks. Real saved diagrams retain their normal file checks. Small 3.51 MB patch from d.1.018.\n",
+    "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.1.19/demolition-demolition-0.1.19-win-x64.exe",
     "patches": [
       {
         "kind": "patch",
-        "baseVersion": "0.1.16",
-        "baseManifestSHA256": "9447e47d063dcc35e2f58335d8d2fc768cbaa16ff17a14e2e790d76df894be4b",
-        "sha256": "471d966068d5828a64e722672f201a03918b7a01be891720947565731419b3a0",
-        "size": 4755089,
-        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.1.18/demolition-demolition-0.1.18-from-0.1.16-patch-win-x64.exe"
+        "baseVersion": "0.1.18",
+        "baseManifestSHA256": "acffa07f0c98b8889e1616e66f2c63ca4a8192932803c99ff62cf440a05905c0",
+        "sha256": "72ea9046ae155ab6a7fdc2fb0de5f8def5fd5f5a59b29fa1c0e353d58feee4bb",
+        "size": 3510984,
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.1.19/demolition-demolition-0.1.19-from-0.1.18-patch-win-x64.exe"
       }
     ]
   }
