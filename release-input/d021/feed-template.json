@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "product": "demolition",
+  "edition": "demolition",
+  "channel": "preview",
+  "platform": "win32",
+  "arch": "x64",
+  "release": {
+    "version": "0.1.21",
+    "windowsVersion": "0.1.21.0",
+    "trust": "unsigned-preview",
+    "size": 0,
+    "sha256": "",
+    "notes": "Publishers can create private licence groups with separate recipient accounts. Shared registers default to showing employees their own incoming and outgoing actions. Managers and action coordinators can enable the full company view. Includes the manager Billing and VAT shortcut and Actions dialog styling.\n",
+    "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.1.21/demolition-demolition-0.1.21-win-x64.exe",
+    "patches": [
+      {
+        "baseVersion": "0.1.20",
+        "baseManifestSHA256": "1806b19812622a4c66eac53e19552141205187363928e8a85a8ce63167e368d2",
+        "kind": "patch",
+        "sha256": "76bf4c7a472949cfed3beac259467b70d5a02dcc419dab6b6d9d508fd33d0f26",
+        "size": 383339,
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.1.21/demolition-demolition-0.1.21-from-0.1.20-patch-win-x64.exe"
+      }
+    ]
+  }
+}
