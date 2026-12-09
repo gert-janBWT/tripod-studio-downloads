@@ -6,21 +6,29 @@
   "platform": "win32",
   "arch": "x64",
   "release": {
-    "version": "0.1.25",
-    "windowsVersion": "0.1.25.0",
+    "version": "0.1.26",
+    "windowsVersion": "0.1.26.0",
     "trust": "unsigned-preview",
-    "size": 213076125,
-    "sha256": "d92043737051b53beb0d7c5b3edbd07a4c172a46fca2023cceee1a53ead6bf6c",
-    "notes": "Demo users without a saved Publisher preview now get a Publisher sign-in shortcut in the account switcher. Demolition sign-in describes the local code shown on screen.\n",
-    "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.1.25/demolition-demolition-0.1.25-win-x64.exe",
+    "size": 211602362,
+    "sha256": "6f77471e3f350abe12126b1942a5cece44b7339f2c4644b2b614b004845a074a",
+    "notes": "BWT Studios Demolition previews the new name and the two BWT Studios logos. Tripod tabs use green, with red and blue reserved for BowTie and BFA. Horizontal compaction now preserves local constraints while compacting the rest of the diagram.\n",
+    "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.1.26/demolition-demolition-0.1.26-win-x64.exe",
     "patches": [
       {
         "baseVersion": "0.1.24",
         "baseManifestSHA256": "7b1cd837cb9aadbb7e4676b377147b6f114e366143824e4f376a07016ea8b5a4",
         "kind": "patch",
-        "sha256": "9bb9ba1326e89c0da36fc2e86bbeea64c0c07fd9de8e80e580f2634b652a5984",
-        "size": 359205,
-        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.1.25/demolition-demolition-0.1.25-from-0.1.24-patch-win-x64.exe"
+        "sha256": "d46cbe1608c52b73c965b3c4fa718a97b6ef11b51a8af18336fe488feae034aa",
+        "size": 559813,
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.1.26/demolition-demolition-0.1.26-from-0.1.24-patch-win-x64.exe"
+      },
+      {
+        "baseVersion": "0.1.25",
+        "baseManifestSHA256": "6874dd5fea15d4be4274f6e5af31bd915b08c5c6f5e84125de19793edaabe32b",
+        "kind": "patch",
+        "sha256": "be322e78781726184749ed488463c78a510126d8f068059ebfd4e01b166cccce",
+        "size": 555672,
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.1.26/demolition-demolition-0.1.26-from-0.1.25-patch-win-x64.exe"
       }
     ]
   }
