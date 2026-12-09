@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "product": "demolition",
+  "edition": "demolition",
+  "channel": "preview",
+  "platform": "win32",
+  "arch": "x64",
+  "release": {
+    "version": "0.1.23",
+    "windowsVersion": "0.1.23.0",
+    "trust": "unsigned-preview",
+    "size": 0,
+    "sha256": "",
+    "notes": "Insert Trios beside parallel inputs or directly before the receiving Event. The affected area is checked for clearance and barriers stay on the selected side of the insertion.\n",
+    "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.1.23/demolition-demolition-0.1.23-win-x64.exe",
+    "patches": [
+      {
+        "baseVersion": "0.1.22",
+        "baseManifestSHA256": "8cf473f783e4d9f3683746e26726039eeb17cd4dc0d66666e683bbae43e0bd04",
+        "kind": "patch",
+        "sha256": "bf0974710979213df60ee88bfd1341b3d7ca54f30a8e306d63498cfa32c61a19",
+        "size": 360742,
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.1.23/demolition-demolition-0.1.23-from-0.1.22-patch-win-x64.exe"
+      }
+    ]
+  }
+}
