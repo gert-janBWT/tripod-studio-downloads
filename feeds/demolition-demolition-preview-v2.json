@@ -6,29 +6,21 @@
   "platform": "win32",
   "arch": "x64",
   "release": {
-    "version": "0.1.24",
-    "windowsVersion": "0.1.24.0",
+    "version": "0.1.25",
+    "windowsVersion": "0.1.25.0",
     "trust": "unsigned-preview",
-    "size": 213075480,
-    "sha256": "dea4397333fd0ddd9b6ca7499fc38a8325f2557c7895fee13856e15f50540b58",
-    "notes": "Event alignment can move an input and the barriers on its connection together to clear a row. New Trio connections use right-hand bends. Includes the d.1.023 Trio insertion layout update.\n",
-    "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.1.24/demolition-demolition-0.1.24-win-x64.exe",
+    "size": 213076125,
+    "sha256": "d92043737051b53beb0d7c5b3edbd07a4c172a46fca2023cceee1a53ead6bf6c",
+    "notes": "Demo users without a saved Publisher preview now get a Publisher sign-in shortcut in the account switcher. Demolition sign-in describes the local code shown on screen.\n",
+    "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.1.25/demolition-demolition-0.1.25-win-x64.exe",
     "patches": [
       {
-        "baseVersion": "0.1.22",
-        "baseManifestSHA256": "8cf473f783e4d9f3683746e26726039eeb17cd4dc0d66666e683bbae43e0bd04",
+        "baseVersion": "0.1.24",
+        "baseManifestSHA256": "7b1cd837cb9aadbb7e4676b377147b6f114e366143824e4f376a07016ea8b5a4",
         "kind": "patch",
-        "sha256": "e888e423f1c23dc8bf6152573f574d8c7b2a97359607717926f6d8f78f615dc2",
-        "size": 363126,
-        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.1.24/demolition-demolition-0.1.24-from-0.1.22-patch-win-x64.exe"
-      },
-      {
-        "baseVersion": "0.1.23",
-        "baseManifestSHA256": "d91428f00d3d5208f139ab16561601ddda7273453fc3755f861ab80bf90e9d6f",
-        "kind": "patch",
-        "sha256": "4e901184a4d2954101f6a982c596e7b88ea668a03db2ea9aa831e23077db06fd",
-        "size": 359270,
-        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.1.24/demolition-demolition-0.1.24-from-0.1.23-patch-win-x64.exe"
+        "sha256": "9bb9ba1326e89c0da36fc2e86bbeea64c0c07fd9de8e80e580f2634b652a5984",
+        "size": 359205,
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.1.25/demolition-demolition-0.1.25-from-0.1.24-patch-win-x64.exe"
       }
     ]
   }
