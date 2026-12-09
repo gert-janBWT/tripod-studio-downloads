@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "product": "demolition",
+  "edition": "demolition",
+  "channel": "preview",
+  "platform": "win32",
+  "arch": "x64",
+  "release": {
+    "version": "0.1.24",
+    "windowsVersion": "0.1.24.0",
+    "trust": "unsigned-preview",
+    "size": 0,
+    "sha256": "",
+    "notes": "Event alignment can move an input and the barriers on its connection together to clear a row. New Trio connections use right-hand bends. Includes the d.1.023 Trio insertion layout update.\n",
+    "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.1.24/demolition-demolition-0.1.24-win-x64.exe",
+    "patches": [
+      {
+        "baseVersion": "0.1.22",
+        "baseManifestSHA256": "8cf473f783e4d9f3683746e26726039eeb17cd4dc0d66666e683bbae43e0bd04",
+        "kind": "patch",
+        "sha256": "e888e423f1c23dc8bf6152573f574d8c7b2a97359607717926f6d8f78f615dc2",
+        "size": 363126,
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.1.24/demolition-demolition-0.1.24-from-0.1.22-patch-win-x64.exe"
+      },
+      {
+        "baseVersion": "0.1.23",
+        "baseManifestSHA256": "d91428f00d3d5208f139ab16561601ddda7273453fc3755f861ab80bf90e9d6f",
+        "kind": "patch",
+        "sha256": "4e901184a4d2954101f6a982c596e7b88ea668a03db2ea9aa831e23077db06fd",
+        "size": 359270,
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.1.24/demolition-demolition-0.1.24-from-0.1.23-patch-win-x64.exe"
+      }
+    ]
+  }
+}
