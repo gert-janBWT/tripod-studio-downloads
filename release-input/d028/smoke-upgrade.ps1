@@ -1,12 +1,20 @@
 $ErrorActionPreference = 'Stop'
 $baseline = Join-Path $env:RUNNER_TEMP 'demolition-027.exe'
-Invoke-WebRequest -UseBasicParsing -Uri 'https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.1.27/demolition-demolition-0.1.27-win-x64.exe' -OutFile $baseline
+Write-Output 'Downloading the published d.1.027 setup.'
+curl.exe --fail --silent --show-error --location --max-time 150 'https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.1.27/demolition-demolition-0.1.27-win-x64.exe' --output $baseline
+if ($LASTEXITCODE -ne 0) { throw 'Baseline download failed' }
 if ((Get-FileHash -LiteralPath $baseline).Hash.ToLowerInvariant() -cne 'c45807b2c4fba051a1ac95302e4793c49dd6610e98e6605e2bc317b89cae5d6c') { throw 'Baseline download hash mismatch' }
 $installDir = Join-Path $env:LOCALAPPDATA 'Programs\Tripod Studio Demolition'
 $inventory = Join-Path $installDir 'App\resources\app\update-installation.json'
 $profile = Join-Path $env:APPDATA 'Tripod Studio Demolition'
 function Install-Silently($file) {
-  $process = Start-Process -FilePath $file -ArgumentList '/S' -Wait -PassThru
+  Write-Output "Running $file"
+  $process = Start-Process -FilePath $file -ArgumentList '/S' -PassThru
+  if (!$process.WaitForExit(150000)) {
+    Stop-Process -Id $process.Id -Force -ErrorAction SilentlyContinue
+    throw "Installer did not exit: $file"
+  }
+  $process.Refresh()
   if ($process.ExitCode -ne 0) { throw "Installer exit code: $($process.ExitCode)" }
 }
 Install-Silently $baseline
