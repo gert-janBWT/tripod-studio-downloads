@@ -6,21 +6,29 @@
   "platform": "win32",
   "arch": "x64",
   "release": {
-    "version": "0.1.23",
-    "windowsVersion": "0.1.23.0",
+    "version": "0.1.24",
+    "windowsVersion": "0.1.24.0",
     "trust": "unsigned-preview",
-    "size": 213075312,
-    "sha256": "36f4dc10a724feeeee080dd73ca443567b9b536eb3e5ff1d3b7923f6ba7f59e5",
-    "notes": "Insert Trios beside parallel inputs or directly before the receiving Event. The affected area is checked for clearance and barriers stay on the selected side of the insertion.\n",
-    "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.1.23/demolition-demolition-0.1.23-win-x64.exe",
+    "size": 213075480,
+    "sha256": "dea4397333fd0ddd9b6ca7499fc38a8325f2557c7895fee13856e15f50540b58",
+    "notes": "Event alignment can move an input and the barriers on its connection together to clear a row. New Trio connections use right-hand bends. Includes the d.1.023 Trio insertion layout update.\n",
+    "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.1.24/demolition-demolition-0.1.24-win-x64.exe",
     "patches": [
       {
         "baseVersion": "0.1.22",
         "baseManifestSHA256": "8cf473f783e4d9f3683746e26726039eeb17cd4dc0d66666e683bbae43e0bd04",
         "kind": "patch",
-        "sha256": "bf0974710979213df60ee88bfd1341b3d7ca54f30a8e306d63498cfa32c61a19",
-        "size": 360742,
-        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.1.23/demolition-demolition-0.1.23-from-0.1.22-patch-win-x64.exe"
+        "sha256": "e888e423f1c23dc8bf6152573f574d8c7b2a97359607717926f6d8f78f615dc2",
+        "size": 363126,
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.1.24/demolition-demolition-0.1.24-from-0.1.22-patch-win-x64.exe"
+      },
+      {
+        "baseVersion": "0.1.23",
+        "baseManifestSHA256": "d91428f00d3d5208f139ab16561601ddda7273453fc3755f861ab80bf90e9d6f",
+        "kind": "patch",
+        "sha256": "4e901184a4d2954101f6a982c596e7b88ea668a03db2ea9aa831e23077db06fd",
+        "size": 359270,
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.1.24/demolition-demolition-0.1.24-from-0.1.23-patch-win-x64.exe"
       }
     ]
   }
