@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "product": "demolition",
+  "edition": "demolition",
+  "channel": "preview",
+  "platform": "win32",
+  "arch": "x64",
+  "release": {
+    "version": "0.1.27",
+    "windowsVersion": "0.1.27.0",
+    "trust": "unsigned-preview",
+    "size": 0,
+    "sha256": "",
+    "notes": "Fix in-app installer verification when upgrading to the BWT Studios Demolition rebrand. Includes the d.1.026 rebrand, tab colours and horizontal compaction fixes.\n",
+    "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.1.27/demolition-demolition-0.1.27-win-x64.exe",
+    "patches": [
+      {
+        "baseVersion": "0.1.24",
+        "baseManifestSHA256": "7b1cd837cb9aadbb7e4676b377147b6f114e366143824e4f376a07016ea8b5a4",
+        "kind": "patch",
+        "sha256": "6d120b82581ccd7150b9df61a2b682e6eca8b33c6e21aefb0c662833805d4748",
+        "size": 561886,
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.1.27/demolition-demolition-0.1.27-from-0.1.24-patch-win-x64.exe"
+      },
+      {
+        "baseVersion": "0.1.25",
+        "baseManifestSHA256": "6874dd5fea15d4be4274f6e5af31bd915b08c5c6f5e84125de19793edaabe32b",
+        "kind": "patch",
+        "sha256": "5fef50eba918e2f2653f4405916e98ffcd039aec003af5c6743e6778601e8da0",
+        "size": 557427,
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.1.27/demolition-demolition-0.1.27-from-0.1.25-patch-win-x64.exe"
+      },
+      {
+        "baseVersion": "0.1.26",
+        "baseManifestSHA256": "0a3f1ceaac0f2a6fd4f3956421dc45a60f8a344adc4b709e64b567ec36909697",
+        "kind": "patch",
+        "sha256": "be303d657985f7626a153d9471b9652aec74f1ba4e32cfa00de98dd8abced641",
+        "size": 358404,
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.1.27/demolition-demolition-0.1.27-from-0.1.26-patch-win-x64.exe"
+      }
+    ]
+  }
+}
