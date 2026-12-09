@@ -1,0 +1,43 @@
+name: Publish approved Demolition d.1.028 once
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/publish-demolition028.yml'
+      - 'release-input/d028/**'
+permissions:
+  contents: read
+jobs:
+  verify-windows:
+    if: github.repository == 'gert-janBWT/tripod-studio-downloads' && github.event.head_commit.message == 'Publish approved Demolition d.1.028 once'
+    runs-on: windows-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Run the installed updater verifier on the actual patches
+        shell: powershell
+        run: release-input/d028/verify-installers.ps1
+      - name: Install d.1.027 and apply the actual d.1.028 patch
+        shell: powershell
+        run: release-input/d028/smoke-upgrade.ps1
+  publish:
+    needs: verify-windows
+    if: github.repository == 'gert-janBWT/tripod-studio-downloads' && github.event.head_commit.message == 'Publish approved Demolition d.1.028 once'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Install packaging tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq nsis p7zip-full python3-pefile
+      - name: Verify payload, publish d.1.028 and update only Demolition v2
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: /usr/bin/python3 release-input/d028/publish.py
