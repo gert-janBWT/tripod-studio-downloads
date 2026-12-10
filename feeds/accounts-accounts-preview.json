@@ -6,13 +6,13 @@
   "platform": "win32",
   "arch": "x64",
   "release": {
-    "version": "1.1.8",
-    "windowsVersion": "1.1.8.0",
+    "version": "1.1.9",
+    "windowsVersion": "1.1.9.0",
     "trust": "unsigned-preview",
     "kind": "full",
-    "sha256": "dd3810b9d32e5fe396524d41fb3e9723fe0f39e49f8a8b56078857b3af7f0e37",
-    "size": 210866006,
-    "notes": "BWT Studios v1.1.008beta brings the updated diagram editor, .studio files, Accounts action registers, private licence groups, and the BWT Studios name to existing Windows installations.",
-    "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/accounts-accounts-1.1.8/accounts-accounts-1.1.8-win-x64.exe"
+    "sha256": "ef776db2c3c6fb8e3e93c8744f3773572f62aeba2dee5429817864dca0a53c44",
+    "size": 210866038,
+    "notes": "Windows installation and update retry fixes.",
+    "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/accounts-accounts-1.1.9/accounts-accounts-1.1.9-win-x64.exe"
   }
 }
