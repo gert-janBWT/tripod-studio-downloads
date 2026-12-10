@@ -6,30 +6,30 @@
   "platform": "win32",
   "arch": "x64",
   "release": {
-    "version": "1.1.13",
-    "windowsVersion": "1.1.13.0",
+    "version": "1.1.14",
+    "windowsVersion": "1.1.14.0",
     "trust": "unsigned-preview",
     "kind": "full",
-    "sha256": "5e825c1e62e2e33567032ca8bcdd1601eb5646620b3ad9f805dab3ded26a21f7",
-    "size": 210869780,
-    "notes": "Full trio drag previews and highlighted insertion gaps, faster placement, revised causal path review, compact selection and context menus, improved dialogs, Accounts version display and Windows .studio icons.",
-    "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/accounts-accounts-1.1.13/accounts-accounts-1.1.13-win-x64.exe",
+    "sha256": "a28b132cc54eb2e76bc6b415d3a4df467a07642f78285f399237da215ddbfd3a",
+    "size": 210870271,
+    "notes": "Existing blocks stay still during trio dragging. Inserting a trio preserves the event row and makes horizontal space for barriers and causal paths.",
+    "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/accounts-accounts-1.1.14/accounts-accounts-1.1.14-win-x64.exe",
     "patches": [
+      {
+        "kind": "patch",
+        "baseVersion": "1.1.13",
+        "baseManifestSHA256": "142e2529ac1e2a131687d361ef7bc3aa29fdf352db84675bd8236360ba8566fe",
+        "sha256": "441048ae103db36d16337bc1bec0a2bc727dc607750cb9eeb369a8c2fbc2d9dd",
+        "size": 590555,
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/accounts-accounts-1.1.14/accounts-accounts-1.1.14-from-1.1.13-patch-win-x64.exe"
+      },
       {
         "kind": "patch",
         "baseVersion": "1.1.12",
         "baseManifestSHA256": "0c719053734c226c1820458f0fc83da32c058a217a579d5873a65ca7b01dce2a",
-        "sha256": "0c807beb30bb494f67239f19da4413730d2a4763e13a7348a73c99df0f87a8a3",
-        "size": 3099684,
-        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/accounts-accounts-1.1.13/accounts-accounts-1.1.13-from-1.1.12-patch-win-x64.exe"
-      },
-      {
-        "kind": "patch",
-        "baseVersion": "1.1.11",
-        "baseManifestSHA256": "15f914eb2849bb549cd0d0f30549a770e765f7aec1f538e32423c3b34ecaeaee",
-        "sha256": "0be6e3802fa227b4274014c574ceaf5d0c14c4025202f22879be8ac7281f8353",
-        "size": 3188885,
-        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/accounts-accounts-1.1.13/accounts-accounts-1.1.13-from-1.1.11-patch-win-x64.exe"
+        "sha256": "c64b83e6dbcecffd5351c14b3f71da6bd7bbbcfe68f22e8bf0deee783b0c1674",
+        "size": 3100097,
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/accounts-accounts-1.1.14/accounts-accounts-1.1.14-from-1.1.12-patch-win-x64.exe"
       }
     ]
   }
