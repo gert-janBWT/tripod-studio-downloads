@@ -6,13 +6,31 @@
   "platform": "win32",
   "arch": "x64",
   "release": {
-    "version": "1.1.10",
-    "windowsVersion": "1.1.10.0",
+    "version": "1.1.11",
+    "windowsVersion": "1.1.11.0",
     "trust": "unsigned-preview",
     "kind": "full",
-    "sha256": "d31718c3882484b002b92c7bb261f0e41e3d506244d3b9fbaf4bc00827c519b5",
-    "size": 210866058,
-    "notes": "The editor window title now shows the beta version when opening or editing diagrams.",
-    "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/accounts-accounts-1.1.10/accounts-accounts-1.1.10-win-x64.exe"
+    "sha256": "711f4425e38bbfbb6f6fe1cb32582b87e3d2c8d7d6304c2896535a4ef3e80ebc",
+    "size": 210866557,
+    "notes": "Improved trio insertion, merged event deletion, causal path layout, diagram actions and exports. A small update is available for the two preceding betas.",
+    "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/accounts-accounts-1.1.11/accounts-accounts-1.1.11-win-x64.exe",
+    "patches": [
+      {
+        "kind": "patch",
+        "baseVersion": "1.1.10",
+        "baseManifestSHA256": "42341d2bee17a31d89b2b38d847cdf6095d91ebe1100d92e75aa8bc0dfb3d1eb",
+        "sha256": "588a123757e26b41b9cad717c62237174cd007b726d982575131c150f1f77135",
+        "size": 2757616,
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/accounts-accounts-1.1.11/accounts-accounts-1.1.11-from-1.1.10-patch-win-x64.exe"
+      },
+      {
+        "kind": "patch",
+        "baseVersion": "1.1.9",
+        "baseManifestSHA256": "31e6740a28bce8308a1bdfbab9d60ab088fc0714d10d7c6626acb68c9c14e891",
+        "sha256": "a930894efa94b23a099ff4279553a2ea6d85c2d3eada501d40e35ad7f1877266",
+        "size": 2757599,
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/accounts-accounts-1.1.11/accounts-accounts-1.1.11-from-1.1.9-patch-win-x64.exe"
+      }
+    ]
   }
 }
