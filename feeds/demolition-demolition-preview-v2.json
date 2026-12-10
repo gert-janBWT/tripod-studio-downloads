@@ -6,21 +6,21 @@
   "platform": "win32",
   "arch": "x64",
   "release": {
-    "version": "0.2.4",
-    "windowsVersion": "0.2.4.0",
+    "version": "0.2.5",
+    "windowsVersion": "0.2.5.0",
     "trust": "unsigned-preview",
-    "sha256": "ad47d6456f149666970c388fc15e29e7d5ccfcb41fc7b8cb69995b4b515807ac",
-    "size": 211585013,
-    "notes": "Adds studio-specific licences, local demo orders and initial BowTie and BFA editing. Simplifies Accounts screens.\n",
-    "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.2.4/demolition-demolition-0.2.4-win-x64.exe",
+    "sha256": "9d43141f1192233f2e9be8d25e8eb884a808fba850588155e75ca09d43162dce",
+    "size": 211585113,
+    "notes": "Separate studio grants and migrate existing grouped grants.\n",
+    "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.2.5/demolition-demolition-0.2.5-win-x64.exe",
     "patches": [
       {
         "kind": "patch",
-        "baseVersion": "0.2.3",
-        "baseManifestSHA256": "8210999c15da27873dbb7c6fee63ea2be413eebf68f65aeeadfaef8525e47d2b",
-        "sha256": "4226738ec7fb8d40617a97e861e8fadaa21c2c787d897d5c97e5f0e15ab06b77",
-        "size": 382102,
-        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.2.4/demolition-demolition-0.2.4-from-0.2.3-patch-win-x64.exe"
+        "baseVersion": "0.2.4",
+        "baseManifestSHA256": "9f5d55a064ca6efd61289634b1921ae88437dd8e21b72ea75aab5f3e5856acc0",
+        "sha256": "c06a91a385fcde3628ea3efa0fd39cda2c264e031e090eb7ae8810699c1cb8e7",
+        "size": 2958707,
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.2.5/demolition-demolition-0.2.5-from-0.2.4-patch-win-x64.exe"
       }
     ]
   }
