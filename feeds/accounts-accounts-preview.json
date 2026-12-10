@@ -6,13 +6,13 @@
   "platform": "win32",
   "arch": "x64",
   "release": {
-    "version": "1.1.9",
-    "windowsVersion": "1.1.9.0",
+    "version": "1.1.10",
+    "windowsVersion": "1.1.10.0",
     "trust": "unsigned-preview",
     "kind": "full",
-    "sha256": "ef776db2c3c6fb8e3e93c8744f3773572f62aeba2dee5429817864dca0a53c44",
-    "size": 210866038,
-    "notes": "Windows installation and update retry fixes.",
-    "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/accounts-accounts-1.1.9/accounts-accounts-1.1.9-win-x64.exe"
+    "sha256": "d31718c3882484b002b92c7bb261f0e41e3d506244d3b9fbaf4bc00827c519b5",
+    "size": 210866058,
+    "notes": "The editor window title now shows the beta version when opening or editing diagrams.",
+    "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/accounts-accounts-1.1.10/accounts-accounts-1.1.10-win-x64.exe"
   }
 }
