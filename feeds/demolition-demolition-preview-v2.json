@@ -6,21 +6,21 @@
   "platform": "win32",
   "arch": "x64",
   "release": {
-    "version": "0.2.2",
-    "windowsVersion": "0.2.2.0",
+    "version": "0.2.3",
+    "windowsVersion": "0.2.3.0",
     "trust": "unsigned-preview",
-    "sha256": "90c66927b2fbb6ecef8fe57d9424274e66c0e2feb950d102b5ea622ce0936038",
-    "size": 211579975,
-    "notes": "Separate studio licence summaries for Tripod, BowTie and BFA.\n",
-    "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.2.2/demolition-demolition-0.2.2-win-x64.exe",
+    "sha256": "854b614b5d55be9345be752df3bcfede22c1a24c728b4e5d59e1e93ee0bc5242",
+    "size": 211580457,
+    "notes": "Studio licence tags, corrected colours and all-studios Bundle. Removed the company-change form.\n",
+    "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.2.3/demolition-demolition-0.2.3-win-x64.exe",
     "patches": [
       {
         "kind": "patch",
-        "baseVersion": "0.2.1",
-        "baseManifestSHA256": "5c2af9120b1d0c9e4d6d31a60b95b25c719ca4c51dee400ca061b7a668180f4a",
-        "sha256": "b93a06d20157f652c0dd9648cc37b7a8be93f4b24b9ffe856b74ec0cb6e79401",
-        "size": 359429,
-        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.2.2/demolition-demolition-0.2.2-from-0.2.1-patch-win-x64.exe"
+        "baseVersion": "0.2.2",
+        "baseManifestSHA256": "7f5912d54670285383bf6aba06caf91e463a59c169425f971958271c9004725e",
+        "sha256": "a90b5f71f1381981ec48ac51a0576e78593229de43ee8d6481ba77f7f1d2c5be",
+        "size": 363449,
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.2.3/demolition-demolition-0.2.3-from-0.2.2-patch-win-x64.exe"
       }
     ]
   }
