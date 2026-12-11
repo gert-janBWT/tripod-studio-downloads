@@ -6,21 +6,21 @@
   "platform": "win32",
   "arch": "x64",
   "release": {
-    "version": "0.2.8",
-    "windowsVersion": "0.2.8.0",
+    "version": "0.2.9",
+    "windowsVersion": "0.2.9.0",
     "trust": "unsigned-preview",
-    "sha256": "1aa34b393fb37d5a478eb79aee9058ce1285d3aa76a9e7124e76612ded817a95",
-    "size": 211585829,
-    "notes": "Updated export options, folder selection, Save As icon and Open tooltip.",
-    "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.2.8/demolition-demolition-0.2.8-win-x64.exe",
+    "sha256": "872eb57fdb714cce42c7c36f8f07c85ebb2af3a20dcacc956f8d1c0c0c1811b0",
+    "size": 211585738,
+    "notes": "Updated Accounts header, profile and company action register help.",
+    "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.2.9/demolition-demolition-0.2.9-win-x64.exe",
     "patches": [
       {
         "kind": "patch",
-        "baseVersion": "0.2.7",
-        "baseManifestSHA256": "e9e50792722fe15d0c4c8439f76432ed0543321a33e90900abeb996c25a89f4a",
-        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.2.8/demolition-demolition-0.2.8-from-0.2.7-patch-win-x64.exe",
-        "size": 2772652,
-        "sha256": "5bf089f232231588ee8b5c75d2942cf200a2f1c265e6b24bd766cc26488b404e"
+        "baseVersion": "0.2.8",
+        "baseManifestSHA256": "90b8a628b125c1703fb710e74f136f72a75dc2832f7c1424ff2dad08da1507b1",
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.2.9/demolition-demolition-0.2.9-from-0.2.8-patch-win-x64.exe",
+        "size": 3249150,
+        "sha256": "06eb102b0b52dad9dd339a124838d66a420883b1ee21b1dffffd106314e57670"
       }
     ]
   }
