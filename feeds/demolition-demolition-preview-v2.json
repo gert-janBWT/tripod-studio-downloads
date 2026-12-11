@@ -6,21 +6,21 @@
   "platform": "win32",
   "arch": "x64",
   "release": {
-    "version": "0.2.7",
-    "windowsVersion": "0.2.7.0",
+    "version": "0.2.8",
+    "windowsVersion": "0.2.8.0",
     "trust": "unsigned-preview",
-    "sha256": "1a71b54ef4fccd1a6947a0f9ada1d10d588894205249e1e9be9ff1ab3d9b8ce8",
-    "size": 211586087,
-    "notes": "Show causal path check progress in the completion notification area.\n",
-    "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.2.7/demolition-demolition-0.2.7-win-x64.exe",
+    "sha256": "1aa34b393fb37d5a478eb79aee9058ce1285d3aa76a9e7124e76612ded817a95",
+    "size": 211585829,
+    "notes": "Updated export options, folder selection, Save As icon and Open tooltip.",
+    "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.2.8/demolition-demolition-0.2.8-win-x64.exe",
     "patches": [
       {
         "kind": "patch",
-        "baseVersion": "0.2.6",
-        "baseManifestSHA256": "480a323f87174bc99a06394cbd6eef96639307ba22a1b1d73f5577f7e7d83e5f",
-        "sha256": "5f46ba455619582da466f80ede4e8fef1456340192bd5f8bb3ebb177238d90ad",
-        "size": 2772739,
-        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.2.7/demolition-demolition-0.2.7-from-0.2.6-patch-win-x64.exe"
+        "baseVersion": "0.2.7",
+        "baseManifestSHA256": "e9e50792722fe15d0c4c8439f76432ed0543321a33e90900abeb996c25a89f4a",
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.2.8/demolition-demolition-0.2.8-from-0.2.7-patch-win-x64.exe",
+        "size": 2772652,
+        "sha256": "5bf089f232231588ee8b5c75d2942cf200a2f1c265e6b24bd766cc26488b404e"
       }
     ]
   }
