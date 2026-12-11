@@ -6,22 +6,22 @@
   "platform": "win32",
   "arch": "x64",
   "release": {
-    "version": "1.1.15",
-    "windowsVersion": "1.1.15.0",
+    "version": "1.1.16",
+    "windowsVersion": "1.1.16.0",
     "trust": "unsigned-preview",
     "kind": "full",
-    "sha256": "f3717c94b3658ef3c373059d43c7e9cf31710208fd385f04bb06d21c67e80af9",
-    "size": 210843329,
-    "notes": "Compact, numbered causal path suggestions, four-pixel placement, dialog focus, consistent editor commands and manager renewal controls.",
-    "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/accounts-accounts-1.1.15/accounts-accounts-1.1.15-win-x64.exe",
+    "sha256": "dabe78b1835fcf75b3e32b45e000093493e5b07b174c0ef3926e4e4227eb2bdb",
+    "size": 210843194,
+    "notes": "Updated shutdown handling and file-lock retries during installation.",
+    "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/accounts-accounts-1.1.16/accounts-accounts-1.1.16-win-x64.exe",
     "patches": [
       {
         "kind": "patch",
-        "baseVersion": "1.1.14",
-        "baseManifestSHA256": "39c2fd86abe97bd6768fe1e7574878b47b94b346cd266f405cc23d6534ef9dda",
-        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/accounts-accounts-1.1.15/accounts-accounts-1.1.15-from-1.1.14-patch-win-x64.exe",
-        "size": 3066735,
-        "sha256": "543789b76c9112c33dd214b86c94e404657d7aec96345aeecd02e7294998cf0a"
+        "baseVersion": "1.1.15",
+        "baseManifestSHA256": "cb32fbfb1829f16b3d2dcb74f434d21e59bd9b89e74e14db99722261d1921ca6",
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/accounts-accounts-1.1.16/accounts-accounts-1.1.16-from-1.1.15-patch-win-x64.exe",
+        "size": 446197,
+        "sha256": "edfa90f3888c58f69c6f0b7b2e967768b1ad6e5cf531dc112a1b4f74664da21e"
       }
     ]
   }
