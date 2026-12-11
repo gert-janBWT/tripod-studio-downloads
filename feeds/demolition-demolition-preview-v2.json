@@ -6,21 +6,21 @@
   "platform": "win32",
   "arch": "x64",
   "release": {
-    "version": "0.2.5",
-    "windowsVersion": "0.2.5.0",
+    "version": "0.2.6",
+    "windowsVersion": "0.2.6.0",
     "trust": "unsigned-preview",
-    "sha256": "9d43141f1192233f2e9be8d25e8eb884a808fba850588155e75ca09d43162dce",
-    "size": 211585113,
-    "notes": "Separate studio grants and migrate existing grouped grants.\n",
-    "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.2.5/demolition-demolition-0.2.5-win-x64.exe",
+    "sha256": "4f8adffb1704ac0e74fed16386ead8c833ac65ff39a2a5852087d9795938a304",
+    "size": 211585563,
+    "notes": "Compact causal-check foldout with numbered results, fine-grid placement, dialog focus, consistent commands and publisher licence categories.\n",
+    "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.2.6/demolition-demolition-0.2.6-win-x64.exe",
     "patches": [
       {
         "kind": "patch",
-        "baseVersion": "0.2.4",
-        "baseManifestSHA256": "9f5d55a064ca6efd61289634b1921ae88437dd8e21b72ea75aab5f3e5856acc0",
-        "sha256": "c06a91a385fcde3628ea3efa0fd39cda2c264e031e090eb7ae8810699c1cb8e7",
-        "size": 2958707,
-        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.2.5/demolition-demolition-0.2.5-from-0.2.4-patch-win-x64.exe"
+        "baseVersion": "0.2.5",
+        "baseManifestSHA256": "8e55232b86f476d91b2ee38a78a39637a41465b4f3457fd12faaf269b2eb0920",
+        "sha256": "b76d375826c2143a7d9afba391669bb21ed51ee9b037fbab2ab47493d6ceab21",
+        "size": 2791155,
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.2.6/demolition-demolition-0.2.6-from-0.2.5-patch-win-x64.exe"
       }
     ]
   }
