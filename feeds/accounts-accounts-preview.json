@@ -6,30 +6,22 @@
   "platform": "win32",
   "arch": "x64",
   "release": {
-    "version": "1.1.14",
-    "windowsVersion": "1.1.14.0",
+    "version": "1.1.15",
+    "windowsVersion": "1.1.15.0",
     "trust": "unsigned-preview",
     "kind": "full",
-    "sha256": "a28b132cc54eb2e76bc6b415d3a4df467a07642f78285f399237da215ddbfd3a",
-    "size": 210870271,
-    "notes": "Existing blocks stay still during trio dragging. Inserting a trio preserves the event row and makes horizontal space for barriers and causal paths.",
-    "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/accounts-accounts-1.1.14/accounts-accounts-1.1.14-win-x64.exe",
+    "sha256": "f3717c94b3658ef3c373059d43c7e9cf31710208fd385f04bb06d21c67e80af9",
+    "size": 210843329,
+    "notes": "Compact, numbered causal path suggestions, four-pixel placement, dialog focus, consistent editor commands and manager renewal controls.",
+    "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/accounts-accounts-1.1.15/accounts-accounts-1.1.15-win-x64.exe",
     "patches": [
       {
         "kind": "patch",
-        "baseVersion": "1.1.13",
-        "baseManifestSHA256": "142e2529ac1e2a131687d361ef7bc3aa29fdf352db84675bd8236360ba8566fe",
-        "sha256": "441048ae103db36d16337bc1bec0a2bc727dc607750cb9eeb369a8c2fbc2d9dd",
-        "size": 590555,
-        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/accounts-accounts-1.1.14/accounts-accounts-1.1.14-from-1.1.13-patch-win-x64.exe"
-      },
-      {
-        "kind": "patch",
-        "baseVersion": "1.1.12",
-        "baseManifestSHA256": "0c719053734c226c1820458f0fc83da32c058a217a579d5873a65ca7b01dce2a",
-        "sha256": "c64b83e6dbcecffd5351c14b3f71da6bd7bbbcfe68f22e8bf0deee783b0c1674",
-        "size": 3100097,
-        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/accounts-accounts-1.1.14/accounts-accounts-1.1.14-from-1.1.12-patch-win-x64.exe"
+        "baseVersion": "1.1.14",
+        "baseManifestSHA256": "39c2fd86abe97bd6768fe1e7574878b47b94b346cd266f405cc23d6534ef9dda",
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/accounts-accounts-1.1.15/accounts-accounts-1.1.15-from-1.1.14-patch-win-x64.exe",
+        "size": 3066735,
+        "sha256": "543789b76c9112c33dd214b86c94e404657d7aec96345aeecd02e7294998cf0a"
       }
     ]
   }
