@@ -28,11 +28,17 @@ jobs:
           } finally {
             $rsa.Dispose()
           }
-      - uses: actions/upload-artifact@v4
-        with:
-          name: bwt-beta-transfer-public-key
-          path: ${{ runner.temp }}/bwt-transfer-public.pem
-          retention-days: 1
+      - name: Expose the public half of the transfer key
+        shell: pwsh
+        run: |
+          $branch = "beta-017-transfer-key-$env:GITHUB_RUN_ID"
+          git switch --create $branch
+          Copy-Item (Join-Path $env:RUNNER_TEMP 'bwt-transfer-public.pem') 'bwt-transfer-public.pem'
+          git add bwt-transfer-public.pem
+          git -c user.name='BWT validation' -c user.email='validation@localhost' commit -m 'Publish one-run public encryption key'
+          git push origin "HEAD:refs/heads/$branch"
+          if ($LASTEXITCODE) { throw 'Unable to publish the transfer public key' }
+          git switch --detach $env:GITHUB_SHA
       - name: Verify the encrypted transfer and upload the draft assets
         shell: pwsh
         env:
