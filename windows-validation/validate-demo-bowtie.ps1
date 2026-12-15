@@ -1,0 +1,112 @@
+$ErrorActionPreference = 'Stop'
+$root = Join-Path $env:LOCALAPPDATA 'Programs\Tripod Studio Demolition'
+$download = Join-Path $env:RUNNER_TEMP 'bwt-installers'
+$inventoryPath = 'App/resources/app/update-installation.json'
+$repo = $env:GITHUB_REPOSITORY
+$target = '0.2.11'
+$edition = 'demolition-demolition'
+New-Item -ItemType Directory -Path $download -Force | Out-Null
+
+function Fetch([string]$version, [string]$name, [string]$hash) {
+    $file = Join-Path $download $name
+    gh release download "$edition-$version" --repo $repo --pattern $name --dir $download
+    if ($LASTEXITCODE) { throw "Download failed for $name" }
+    if ((Get-FileHash -LiteralPath $file -Algorithm SHA256).Hash.ToLowerInvariant() -ne $hash) { throw "Hash mismatch for $name" }
+    return $file
+}
+
+function Assert-Identity([string]$file, [string]$kind) {
+    $version = (Get-Item -LiteralPath $file).VersionInfo
+    if ($version.FileVersion -cne "$target.0" -or $version.ProductVersion -cne 'd.2.011') { throw 'Wrong Setup file version' }
+    if ($version.ProductName -cnotin @('Tripod Studio Demolition','BWT Studios Demolition')) { throw 'Wrong product identity' }
+    if ($version.FileDescription -cne "$($version.ProductName) d.2.011 $kind") { throw 'Wrong package kind' }
+    if ((Get-AuthenticodeSignature -LiteralPath $file).Status -ne 'NotSigned') { throw 'Wrong preview signature status' }
+}
+
+function Install([string]$file) {
+    Write-Output "Running $(Split-Path -Leaf $file)"
+    if ((Split-Path -Leaf $file) -eq 'Uninstall.exe') {
+        $process = Start-Process -FilePath $file -ArgumentList '/S' -Wait -PassThru
+        if ($process.ExitCode) { throw "Uninstall exited $($process.ExitCode)" }
+        return
+    }
+    $modulePath = $env:PSModulePath
+    try {
+        $env:PSModulePath = $null
+        $process = Start-Process -FilePath $file -ArgumentList '/S' -PassThru
+    } finally { $env:PSModulePath = $modulePath }
+    if (!$process.WaitForExit(60000)) {
+        $timings = Join-Path $root 'App/update-timing.json'
+        if (Test-Path -LiteralPath $timings) { Get-Content -Raw -LiteralPath $timings | Write-Output }
+        try {
+            Add-Type -AssemblyName UIAutomationClient
+            Add-Type -AssemblyName UIAutomationTypes
+            $condition = [System.Windows.Automation.PropertyCondition]::new([System.Windows.Automation.AutomationElement]::ProcessIdProperty,$process.Id)
+            foreach ($window in [System.Windows.Automation.AutomationElement]::RootElement.FindAll([System.Windows.Automation.TreeScope]::Children,$condition)) {
+                foreach ($element in $window.FindAll([System.Windows.Automation.TreeScope]::Descendants,[System.Windows.Automation.Condition]::TrueCondition)) {
+                    if ($element.Current.Name) { Write-Output $element.Current.Name }
+                }
+            }
+        } catch { Write-Output $_ }
+        $process.Kill()
+        throw "Setup did not exit for $file"
+    }
+    if ($process.ExitCode) { throw "Setup exited $($process.ExitCode) for $file" }
+}
+
+function Assert-Installation([string]$version) {
+    $inventory = Get-Content -Raw -LiteralPath (Join-Path $root $inventoryPath) | ConvertFrom-Json
+    if ($inventory.product -ne 'demolition' -or $inventory.edition -ne 'demolition' -or $inventory.version -ne $version) { throw 'Wrong product or version installed' }
+    foreach ($entry in $inventory.files) {
+        $path = Join-Path $root $entry.path
+        if ((Get-Item -LiteralPath $path).Length -ne $entry.size) { throw "Wrong file length: $($entry.path)" }
+        if ((Get-FileHash -LiteralPath $path -Algorithm SHA256).Hash.ToLowerInvariant() -ne $entry.sha256) { throw "Wrong file hash: $($entry.path)" }
+    }
+    $key = 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Uninstall\TripodStudioDemolition'
+    $entry = Get-ItemProperty $key
+    if ($entry.InstallLocation -ne $root -or $entry.DisplayName -ne 'BWT Studios Demolition') { throw 'Wrong installed product identity' }
+    if ($version -eq $target -and $entry.DisplayVersion -ne 'v2.1.011demo') { throw 'Wrong Windows display version' }
+    $shortcut = Join-Path ([Environment]::GetFolderPath('Programs')) 'BWT Studios Demolition\BWT Studios Demolition.lnk'
+    if (!(Test-Path -LiteralPath $shortcut)) { throw 'Program shortcut missing' }
+    $shell = Join-Path $root 'App/resources/app/Demolition.html'
+    if ($version -eq $target -and !(Select-String -Quiet -SimpleMatch 'function validateBowtie(input)' -LiteralPath $shell)) { throw 'BowTie studio missing' }
+    Write-Output "Verified $version, $(@($inventory.files).Count) files, Windows registration and shortcuts."
+}
+
+$feed = Get-Content -Raw -LiteralPath (Join-Path $PSScriptRoot 'demo-011-feed.json') | ConvertFrom-Json
+$baseVersion = $env:BWT_BASE_VERSION
+if ($baseVersion -eq 'clean') {
+    $package = Fetch $target "$edition-$target-win-x64.exe" $feed.release.sha256
+    Assert-Identity $package 'Setup'
+    Install $package
+    Assert-Installation $target
+} else {
+    $hashes = Get-Content -Raw -LiteralPath (Join-Path $PSScriptRoot 'demo-011-bases.json') | ConvertFrom-Json -AsHashtable
+    if (!$hashes[$baseVersion]) { throw 'No pinned base installer' }
+    $base = Fetch $baseVersion "$edition-$baseVersion-win-x64.exe" $hashes[$baseVersion]
+    $patchInfo = $feed.release.patches | Where-Object { $_.baseVersion -eq $baseVersion }
+    if (!$patchInfo) { throw "No direct patch from $baseVersion" }
+    $patch = Fetch $target "$edition-$target-from-$baseVersion-patch-win-x64.exe" $patchInfo.sha256
+    Assert-Identity $patch 'Update'
+    Install $base
+    Assert-Installation $baseVersion
+    $profile = Join-Path $env:APPDATA 'Tripod Studio Demolition'
+    New-Item -ItemType Directory -Force -Path $profile | Out-Null
+    $profileNote = Join-Path $profile 'validation-preferences.txt'
+    $document = Join-Path $root 'validation-local.studio'
+    Set-Content -LiteralPath $profileNote -Value 'account data'
+    Set-Content -LiteralPath $document -Value 'user-owned file'
+    Install $patch
+    Assert-Installation $target
+    $timings = Get-Content -Raw -LiteralPath (Join-Path $root 'App/update-timing.json') | ConvertFrom-Json
+    if ($timings.result -ne 'success') { throw 'Small update did not report success' }
+    $timings | ConvertTo-Json -Depth 4 -Compress | Write-Output
+    if ((Get-Content -LiteralPath $profileNote) -ne 'account data') { throw 'Account data changed' }
+    if ((Get-Content -LiteralPath $document) -ne 'user-owned file') { throw 'Unowned file changed' }
+}
+$uninstaller = Join-Path $root 'App/Uninstall.exe'
+Install $uninstaller
+if (Test-Path -LiteralPath (Join-Path $root $inventoryPath)) { throw 'Uninstall left the installed manifest behind' }
+if (Test-Path 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Uninstall\TripodStudioDemolition') { throw 'Uninstall left product registration behind' }
+if ($document -and (Get-Content -LiteralPath $document) -ne 'user-owned file') { throw 'Uninstall removed the unowned file' }
+Write-Output 'Native uninstall verified.'
