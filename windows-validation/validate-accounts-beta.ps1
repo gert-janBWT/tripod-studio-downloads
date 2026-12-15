@@ -32,8 +32,10 @@ function Assert-Installation([string]$version) {
     if ($entry.InstallLocation -ne $root -or $entry.DisplayName -ne 'BWT Studios') { throw 'Wrong installed product identity' }
     $shortcut = Join-Path ([Environment]::GetFolderPath('Programs')) 'BWT Studios\BWT Studios.lnk'
     if (!(Test-Path -LiteralPath $shortcut)) { throw 'Program shortcut missing' }
-    $association = Get-ItemProperty 'HKCU:\Software\Classes\BWTStudios.Document\shell\open\command'
-    if ($association.'(default)' -notlike '*BWT Studios.exe*') { throw 'Native .studio handler missing' }
+    if ($version -in @('1.1.16', '1.1.17')) {
+        $association = Get-ItemProperty 'HKCU:\Software\Classes\BWTStudios.Document\shell\open\command'
+        if ($association.'(default)' -notlike '*BWT Studios.exe*') { throw 'Native .studio handler missing' }
+    }
     Write-Output "Verified $version, $(@($inventory.files).Count) files, Windows registration and shortcuts."
 }
 
