@@ -2,7 +2,7 @@ $ErrorActionPreference = 'Stop'
 $branch = 'refs/heads/beta-017-encrypted-transport'
 $workspace = Join-Path $env:RUNNER_TEMP 'bwt-transfer'
 $archive = Join-Path $env:RUNNER_TEMP 'bwt-transfer.tar'
-$keyFile = Join-Path $env:RUNNER_TEMP 'bwt-transfer-private.bin'
+$keyFile = Join-Path $env:RUNNER_TEMP 'bwt-transfer-private.json'
 $feed = Get-Content -Raw -LiteralPath (Join-Path $PSScriptRoot 'beta-017-feed.json') | ConvertFrom-Json
 $expected = @{}
 foreach ($entry in @($feed.release) + @($feed.release.patches)) {
@@ -32,8 +32,12 @@ if ($manifest.run -ne $env:GITHUB_RUN_ID -or $manifest.files.Count -ne $expected
 
 $rsa = [System.Security.Cryptography.RSA]::Create()
 try {
-    $consumed = 0
-    $rsa.ImportPkcs8PrivateKey([IO.File]::ReadAllBytes($keyFile), [ref]$consumed)
+    $parts = Get-Content -Raw -LiteralPath $keyFile | ConvertFrom-Json
+    $parameters = [System.Security.Cryptography.RSAParameters]::new()
+    foreach ($name in 'Modulus','Exponent','D','P','Q','DP','DQ','InverseQ') {
+        $parameters.$name = [Convert]::FromBase64String($parts.$name)
+    }
+    $rsa.ImportParameters($parameters)
     $key = $rsa.Decrypt([Convert]::FromBase64String($manifest.key), [System.Security.Cryptography.RSAEncryptionPadding]::OaepSHA256)
 } finally {
     $rsa.Dispose()
