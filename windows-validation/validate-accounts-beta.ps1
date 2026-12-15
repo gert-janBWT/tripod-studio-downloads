@@ -14,7 +14,28 @@ function Fetch([string]$version, [string]$name, [string]$hash) {
 }
 
 function Install([string]$file) {
-    $process = Start-Process -FilePath $file -ArgumentList '/S' -Wait -PassThru
+    Write-Output "Running $(Split-Path -Leaf $file)"
+    $process = Start-Process -FilePath $file -ArgumentList '/S' -PassThru
+    if (!$process.WaitForExit(45000)) {
+        $timings = Join-Path $root 'App/update-timing.json'
+        if (Test-Path -LiteralPath $timings) { Get-Content -Raw -LiteralPath $timings | Write-Output }
+        try {
+            Add-Type -AssemblyName UIAutomationClient
+            Add-Type -AssemblyName UIAutomationTypes
+            $pidCondition = [System.Windows.Automation.PropertyCondition]::new(
+                [System.Windows.Automation.AutomationElement]::ProcessIdProperty, $process.Id)
+            $windows = [System.Windows.Automation.AutomationElement]::RootElement.FindAll(
+                [System.Windows.Automation.TreeScope]::Children, $pidCondition)
+            foreach ($window in $windows) {
+                Write-Output "Setup window: $($window.Current.Name)"
+                foreach ($element in $window.FindAll([System.Windows.Automation.TreeScope]::Descendants, [System.Windows.Automation.Condition]::TrueCondition)) {
+                    if ($element.Current.Name) { Write-Output $element.Current.Name }
+                }
+            }
+        } catch { Write-Output $_ }
+        $process.Kill()
+        throw "Setup did not exit for $file"
+    }
     if ($process.ExitCode) { throw "Setup exited $($process.ExitCode) for $file" }
 }
 
@@ -30,6 +51,7 @@ function Assert-Installation([string]$version) {
     $key = 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Uninstall\TripodStudioAccounts'
     $entry = Get-ItemProperty $key
     if ($entry.InstallLocation -ne $root -or $entry.DisplayName -ne 'BWT Studios') { throw 'Wrong installed product identity' }
+    if ($version -eq '1.1.17' -and $entry.DisplayVersion -ne 'v1.1.017beta') { throw 'Wrong Windows display version' }
     $shortcut = Join-Path ([Environment]::GetFolderPath('Programs')) 'BWT Studios\BWT Studios.lnk'
     if (!(Test-Path -LiteralPath $shortcut)) { throw 'Program shortcut missing' }
     if ($version -in @('1.1.16', '1.1.17')) {
