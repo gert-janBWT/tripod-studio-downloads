@@ -1,0 +1,20 @@
+name: Validate Accounts beta on Windows
+on:
+  push:
+    branches:
+      - beta-017-windows-validation
+permissions:
+  contents: read
+jobs:
+  install:
+    runs-on: windows-2025
+    timeout-minutes: 18
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify native installer and update
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: ./windows-validation/validate-accounts-beta.ps1
