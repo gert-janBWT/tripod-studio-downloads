@@ -15,7 +15,18 @@ function Fetch([string]$version, [string]$name, [string]$hash) {
 
 function Install([string]$file) {
     Write-Output "Running $(Split-Path -Leaf $file)"
-    $process = Start-Process -FilePath $file -ArgumentList '/S' -PassThru
+    if ((Split-Path -Leaf $file) -eq 'Uninstall.exe') {
+        $process = Start-Process -FilePath $file -ArgumentList '/S' -Wait -PassThru
+        if ($process.ExitCode) { throw "Uninstall exited $($process.ExitCode)" }
+        return
+    }
+    # Explorer does not pass PowerShell 7's module path to the legacy host.
+    # Give the native installer the same Windows PowerShell environment as users.
+    $modulePath = $env:PSModulePath
+    try {
+        $env:PSModulePath = $null
+        $process = Start-Process -FilePath $file -ArgumentList '/S' -PassThru
+    } finally { $env:PSModulePath = $modulePath }
     if (!$process.WaitForExit(45000)) {
         $timings = Join-Path $root 'App/update-timing.json'
         if (Test-Path -LiteralPath $timings) { Get-Content -Raw -LiteralPath $timings | Write-Output }
@@ -88,6 +99,9 @@ if ($baseVersion -eq 'clean') {
     Set-Content -LiteralPath $document -Value 'user-owned file'
     Install $patch
     Assert-Installation $target
+    $timings = Get-Content -Raw -LiteralPath (Join-Path $root 'App/update-timing.json') | ConvertFrom-Json
+    if ($timings.result -ne 'success') { throw 'Small update did not report success' }
+    $timings | ConvertTo-Json -Depth 4 -Compress | Write-Output
     if ((Get-Content -LiteralPath $profileNote) -ne 'account data') { throw 'Account data changed' }
     if ((Get-Content -LiteralPath $document) -ne 'user-owned file') { throw 'Unowned file changed' }
 }
