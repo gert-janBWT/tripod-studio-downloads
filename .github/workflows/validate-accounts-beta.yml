@@ -6,15 +6,48 @@ on:
 permissions:
   contents: read
 jobs:
-  install:
+  receive:
     runs-on: windows-2025
     timeout-minutes: 18
     permissions:
       contents: write
     steps:
       - uses: actions/checkout@v4
+      - name: Create a one-run release transfer key
+        shell: pwsh
+        run: |
+          $rsa = [System.Security.Cryptography.RSA]::Create(3072)
+          try {
+            [IO.File]::WriteAllText((Join-Path $env:RUNNER_TEMP 'bwt-transfer-public.pem'), $rsa.ExportSubjectPublicKeyInfoPem())
+            [IO.File]::WriteAllBytes((Join-Path $env:RUNNER_TEMP 'bwt-transfer-private.bin'), $rsa.ExportPkcs8PrivateKey())
+          } finally {
+            $rsa.Dispose()
+          }
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bwt-beta-transfer-public-key
+          path: ${{ runner.temp }}/bwt-transfer-public.pem
+          retention-days: 1
+      - name: Verify the encrypted transfer and upload the draft assets
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: ./windows-validation/receive-beta-assets.ps1
+  install:
+    needs: receive
+    runs-on: windows-2025
+    timeout-minutes: 18
+    permissions:
+      contents: write
+    strategy:
+      fail-fast: false
+      matrix:
+        base: [clean, '1.1.8', '1.1.15', '1.1.16']
+    steps:
+      - uses: actions/checkout@v4
       - name: Verify native installer and update
         shell: pwsh
         env:
           GH_TOKEN: ${{ github.token }}
+          BWT_BASE_VERSION: ${{ matrix.base }}
         run: ./windows-validation/validate-accounts-beta.ps1

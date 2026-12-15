@@ -37,6 +37,39 @@ function Assert-Installation([string]$version) {
     Write-Output "Verified $version, $(@($inventory.files).Count) files, Windows registration and shortcuts."
 }
 
-$base = Fetch '1.1.16' 'accounts-accounts-1.1.16-win-x64.exe' 'dabe78b1835fcf75b3e32b45e000093493e5b07b174c0ef3926e4e4227eb2bdb'
-Install $base
-Assert-Installation '1.1.16'
+
+$target = '1.1.17'
+$feed = Get-Content -Raw -LiteralPath (Join-Path $PSScriptRoot 'beta-017-feed.json') | ConvertFrom-Json
+$baseVersion = $env:BWT_BASE_VERSION
+if ($baseVersion -eq 'clean') {
+    $package = Fetch $target "accounts-accounts-$target-win-x64.exe" $feed.release.sha256
+    if ((Get-Item -LiteralPath $package).VersionInfo.FileVersion -ne "$target.0") { throw 'Wrong Setup file version' }
+    Install $package
+    Assert-Installation $target
+} else {
+    $baseFull = (Get-Content -Raw -LiteralPath (Join-Path $PSScriptRoot 'beta-base-hashes.json') | ConvertFrom-Json -AsHashtable)[$baseVersion]
+    if (!$baseFull) { throw 'No pinned base installer' }
+    $base = Fetch $baseVersion "accounts-accounts-$baseVersion-win-x64.exe" $baseFull
+    $patchInfo = $feed.release.patches | Where-Object { $_.baseVersion -eq $baseVersion }
+    if (!$patchInfo) { throw "No direct patch from $baseVersion" }
+    $patch = Fetch $target "accounts-accounts-$target-from-$baseVersion-patch-win-x64.exe" $patchInfo.sha256
+    if ((Get-Item -LiteralPath $patch).VersionInfo.FileVersion -ne "$target.0") { throw 'Wrong Update file version' }
+    Install $base
+    Assert-Installation $baseVersion
+    $profile = Join-Path $env:APPDATA 'Tripod Studio Accounts'
+    New-Item -ItemType Directory -Force -Path $profile | Out-Null
+    $profileNote = Join-Path $profile 'validation-preferences.txt'
+    $document = Join-Path $root 'validation-local.studio'
+    Set-Content -LiteralPath $profileNote -Value 'account data'
+    Set-Content -LiteralPath $document -Value 'user-owned file'
+    Install $patch
+    Assert-Installation $target
+    if ((Get-Content -LiteralPath $profileNote) -ne 'account data') { throw 'Account data changed' }
+    if ((Get-Content -LiteralPath $document) -ne 'user-owned file') { throw 'Unowned file changed' }
+}
+$uninstaller = Join-Path $root 'App/Uninstall.exe'
+Install $uninstaller
+if (Test-Path -LiteralPath (Join-Path $root $inventoryPath)) { throw 'Uninstall left the installed manifest behind' }
+if (Test-Path 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Uninstall\TripodStudioAccounts') { throw 'Uninstall left product registration behind' }
+if ($document -and (Get-Content -LiteralPath $document) -ne 'user-owned file') { throw 'Uninstall removed the unowned file' }
+Write-Output 'Native uninstall verified.'
