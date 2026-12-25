@@ -1,13 +1,48 @@
-# Tripod Studio downloads
+# Historical Windows checks
 
-Official release downloads and update information for Tripod Studio and Tripod Studio Accounts, published by Better Work Together.
+These commits retain Windows verification scripts, workflow definitions and expected hashes for retired test branches. They are preserved as parents of this index. Some historical downloads have been retired. Use the current release feeds on main for downloads.
 
-## Standalone update test
-
-[Download the 0.5.90 updater test installer](https://github.com/gert-janBWT/tripod-studio-downloads/releases/tag/studio-standalone-0.5.90). Install this revised 0.5.90 manually once, even if you already have the earlier 0.5.90. Future standalone preview releases will be offered at startup, or through Settings → Help → Application updates.
-
-This standalone preview is unsigned, so Windows may show a warning. Download integrity and installer identity are checked. Customer releases still require publisher certificate verification and their update feeds remain inactive.
-
-Stable and preview releases are separate. Studio, Accounts and the standalone development edition each have distinct update identities.
-
-This repository contains release information and distributable installers only. It does not contain the application source code, account records, investigation files or signing credentials. GitHub's automatic source archives contain only this downloads repository.
+- [beta-017-windows-validation](https://github.com/gert-janBWT/tripod-studio-downloads/tree/90ad2a54bc3a6cb152119dc02702a52bde3c1633/windows-validation)
+- [beta-019-windows-validation](https://github.com/gert-janBWT/tripod-studio-downloads/tree/b5c37304096fa9c4e31bd818fd19890cc14573a3/windows-validation)
+- [beta-020-windows-validation](https://github.com/gert-janBWT/tripod-studio-downloads/tree/633245e3e5d48908b8270ab394d3c5d1d626d9a5/windows-validation)
+- [beta-021-windows-validation](https://github.com/gert-janBWT/tripod-studio-downloads/tree/4ecb758ab265741188ca957a2c2410b79dbe6641/windows-validation)
+- [beta-022-windows-validation](https://github.com/gert-janBWT/tripod-studio-downloads/tree/06ca521a29ae0d2672b58dfd6499e9d471c06537/windows-validation)
+- [demo-011-windows-validation](https://github.com/gert-janBWT/tripod-studio-downloads/tree/c37a2fa50a2ccaa07daf09ab4ea39fa0620969c7/windows-validation)
+- [demo-012-windows-validation](https://github.com/gert-janBWT/tripod-studio-downloads/tree/2df89003ff4b910f94c0aaeafea13e9c6e980168/windows-validation)
+- [demo-013-windows-validation](https://github.com/gert-janBWT/tripod-studio-downloads/tree/c834b40246b671cee63bf850f852332edc9c19fa/windows-validation)
+- [demo-014-windows-validation](https://github.com/gert-janBWT/tripod-studio-downloads/tree/377b54560c0100b56ad83236f6fb972b3d71f820/windows-validation)
+- [demo-015-windows-validation](https://github.com/gert-janBWT/tripod-studio-downloads/tree/94e8493c197731c29aa2cb6dbe6d8ddf5cf54513/windows-validation)
+- [demo-016-windows-validation](https://github.com/gert-janBWT/tripod-studio-downloads/tree/2ab1c5e827aa9c302dc72e0b44248de6df9ed30e/windows-validation)
+- [demo-017-windows-validation](https://github.com/gert-janBWT/tripod-studio-downloads/tree/59fec6c1d35984e503711ca5bd25b6ffe68fe65d/windows-validation)
+- [demo-018-windows-validation](https://github.com/gert-janBWT/tripod-studio-downloads/tree/d9ce527f71fe8bdfa144e680cedc6166a5bb53c4/windows-validation)
+- [demo-019-windows-validation](https://github.com/gert-janBWT/tripod-studio-downloads/tree/92bdabf81422b2ca76b567bda4be60c2f5a6d7ce/windows-validation)
+- [demo-021-windows-validation](https://github.com/gert-janBWT/tripod-studio-downloads/tree/1aad556d532dfb089ccfbb4cda55df3c66c46252/windows-validation)
+- [demo-022-windows-validation](https://github.com/gert-janBWT/tripod-studio-downloads/tree/d685aaac2b9d534aa6d890a7243d9bef91b03207/windows-validation)
+- [demo-023-windows-validation](https://github.com/gert-janBWT/tripod-studio-downloads/tree/6b7f75c81a964cd2990ec187124511e7c8b85660/windows-validation)
+- [demo-024-windows-validation](https://github.com/gert-janBWT/tripod-studio-downloads/tree/80260cddcce7d2ca3d551f46fb6569eac5b6116d/windows-validation)
+- [demo-025-windows-validation](https://github.com/gert-janBWT/tripod-studio-downloads/tree/24f27567a09a23f16c1205eb9ce6d1f5807268eb/windows-validation)
+- [demo-026-windows-validation](https://github.com/gert-janBWT/tripod-studio-downloads/tree/8550edf43f8ed2a0c3940f981ec239dc4e590641/windows-validation)
+- [demo-027-windows-validation](https://github.com/gert-janBWT/tripod-studio-downloads/tree/89f965dffed5ba82720b247394ebf11ba64cd132/windows-validation)
+- [demo-028-windows-validation](https://github.com/gert-janBWT/tripod-studio-downloads/tree/71670b910f793ab70ff3510e86ffa8c8b4a239f1/windows-validation)
+- [demo-029-windows-validation](https://github.com/gert-janBWT/tripod-studio-downloads/tree/55117adf029cd02eaf92ffe5acd4223fc77dead7/windows-validation)
+- [demo-030-windows-validation](https://github.com/gert-janBWT/tripod-studio-downloads/tree/9b57ea7a0142bb36830848caee7334017e542a2a/windows-validation)
+- [demo-031-windows-validation](https://github.com/gert-janBWT/tripod-studio-downloads/tree/a9f72b56141160c49de87e8edc799c8a82b0022b/windows-validation)
+- [demo-032-windows-validation](https://github.com/gert-janBWT/tripod-studio-downloads/tree/7e5d46f883df744d83e49e68a18476b2906b201f/windows-validation)
+- [demo-033-windows-validation](https://github.com/gert-janBWT/tripod-studio-downloads/tree/ec6f9d4ff5ababe6a6d65d16ab60f186a608986a/windows-validation)
+- [demo-034-windows-validation](https://github.com/gert-janBWT/tripod-studio-downloads/tree/5a16f30dc1debc3e58145e069b78df5f2960fe89/windows-validation)
+- [demo-035-windows-validation](https://github.com/gert-janBWT/tripod-studio-downloads/tree/6ba707454e48e647f732aaca2737d8f3175dc636/windows-validation)
+- [demo-036-windows-validation](https://github.com/gert-janBWT/tripod-studio-downloads/tree/dec2ffd789118242b17b5291c1adf1d20a75fcda/windows-validation)
+- [demo-036b-windows-validation](https://github.com/gert-janBWT/tripod-studio-downloads/tree/7e2793ab4a9a3eee5167eeb300dcc131ee3c2945/windows-validation)
+- [demo-037-windows-validation](https://github.com/gert-janBWT/tripod-studio-downloads/tree/3ebdba09e611f89ebe3af906723ad07637e7f693/windows-validation)
+- [demo-038-windows-validation](https://github.com/gert-janBWT/tripod-studio-downloads/tree/82102be9f3f4403021e811d9258e530b40cfa149/windows-validation)
+- [demo-039-windows-validation](https://github.com/gert-janBWT/tripod-studio-downloads/tree/81d39d5d23702bb183f3ed0e003ef380a1be71eb/windows-validation)
+- [demo-040-windows-validation](https://github.com/gert-janBWT/tripod-studio-downloads/tree/e3bd54bd9334389ef7cd62030dacf71469893bb8/windows-validation)
+- [demo-040b-windows-validation](https://github.com/gert-janBWT/tripod-studio-downloads/tree/ce927b190b4241160916ee1ff0569a3b981527ea/windows-validation)
+- [demo-041-windows-validation](https://github.com/gert-janBWT/tripod-studio-downloads/tree/75ca9cd9c2a26716f82ebbd98a5e9f512c81b792/windows-validation)
+- [demo-042-windows-validation](https://github.com/gert-janBWT/tripod-studio-downloads/tree/531e75304f5997ee61741789a1a4a930265e880b/windows-validation)
+- [demo-043-windows-validation](https://github.com/gert-janBWT/tripod-studio-downloads/tree/a380c60eabbd362e383f1e69991b072b73231a38/windows-validation)
+- [demo-044-windows-validation](https://github.com/gert-janBWT/tripod-studio-downloads/tree/376ff5d7f3bab73e04152f86c86d30638a1953b3/windows-validation)
+- [demo-045-windows-validation](https://github.com/gert-janBWT/tripod-studio-downloads/tree/aea774fffbf6ceebdeee6bc32b28ccbed5424307/windows-validation)
+- [demo-046-windows-recheck](https://github.com/gert-janBWT/tripod-studio-downloads/tree/7ac01436a8b22bd4b8d5e6654f4c0135a1d014b7/windows-validation)
+- [demo-046-windows-validation](https://github.com/gert-janBWT/tripod-studio-downloads/tree/cec39185b02e72f70ddd0dfcfb7c5ce4390d530d/windows-validation)
+- [demo-047-windows-validation](https://github.com/gert-janBWT/tripod-studio-downloads/tree/77d0f2330fec2daa0de5f83da50a4ec91752cf69/windows-validation)
