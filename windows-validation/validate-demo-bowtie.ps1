@@ -26,8 +26,21 @@ function Assert-Identity([string]$file, [string]$kind) {
 function Install([string]$file) {
     Write-Output "Running $(Split-Path -Leaf $file)"
     if ((Split-Path -Leaf $file) -eq 'Uninstall.exe') {
-        $process = Start-Process -FilePath $file -ArgumentList '/S' -Wait -PassThru
+        # The NSIS executable launches a temporary copy. Check both the
+        # launcher exit code and the actual footprint after the copy runs.
+        $process = Start-Process -FilePath $file -ArgumentList '/S' -PassThru
+        if (!$process.WaitForExit(60000)) { throw 'Uninstall launcher timed out' }
         if ($process.ExitCode) { throw "Uninstall exited $($process.ExitCode)" }
+        $limit = (Get-Date).AddSeconds(60)
+        while ((Test-Path -LiteralPath (Join-Path $root $inventoryPath)) -or
+               (Test-Path -LiteralPath (Join-Path $root 'App\Tripod Studio Demolition.exe')) -or
+               (Test-Path 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Uninstall\TripodStudioDemolition')) {
+            if ((Get-Date) -ge $limit) {
+                Get-Process | Where-Object { $_.MainWindowTitle -like '*Demolition*' -or $_.Path -like "$root*" } | Select-Object Name, MainWindowTitle, Id
+                throw 'Uninstaller did not remove the application'
+            }
+            Start-Sleep -Milliseconds 250
+        }
         return
     }
     $modulePath = $env:PSModulePath
@@ -108,6 +121,16 @@ if ($baseVersion -eq 'clean') {
             $null = $proc.CloseMainWindow()
             if (!$proc.WaitForExit(15000)) { $proc.Kill($true); throw 'Windows did not close normally' }
         }
+        # Wait for the process tree to finish the normal application shutdown.
+        $limit = (Get-Date).AddSeconds(30)
+        do {
+            $remaining = @(Get-Process | Where-Object { $_.Path -like "$root\*" })
+            if (!$remaining.Count) { break }
+            $remaining | Select-Object Name, Id | Out-Host
+            if ((Get-Date) -ge $limit) { throw 'Application process remained after close' }
+            Start-Sleep -Milliseconds 500
+        } while ($true)
+        Write-Output 'All application processes exited normally.'
         Remove-Item -LiteralPath $policyFile
     }
 } else {
