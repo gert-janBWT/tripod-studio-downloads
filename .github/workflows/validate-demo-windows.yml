@@ -19,7 +19,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           $ErrorActionPreference='Stop'
-          $r = gh api "repos/$env:GITHUB_REPOSITORY/releases/$(cat ../id.txt)" | ConvertFrom-Json
+          $r = gh api "repos/$env:GITHUB_REPOSITORY/releases/496789770" | ConvertFrom-Json
           $feed = (Get-Content -Raw 'windows-validation/demo-046-feed.json' | ConvertFrom-Json).release
           if (!$r.draft -or $r.tag_name -ne "demolition-demolition-$($feed.version)" -or $r.assets.Count -ne 21) { throw 'Unexpected release' }
           foreach ($item in (@($feed) + $feed.patches)) {
