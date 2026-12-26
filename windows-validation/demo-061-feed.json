@@ -1,0 +1,179 @@
+{
+  "schema": 1,
+  "product": "demolition",
+  "edition": "demolition",
+  "channel": "preview",
+  "platform": "win32",
+  "arch": "x64",
+  "release": {
+    "version": "0.2.61",
+    "windowsVersion": "0.2.61.0",
+    "trust": "unsigned-preview",
+    "sha256": "e786bcca18513a28f9b1d1547722a6358f3caf7a7464881ddc8771fa040201c4",
+    "size": 212398870,
+    "notes": "Align Events and Object/Agent placement share branch spacing. Already placed inputs follow their events. Crowded branches can expand beyond six grid squares. Causal scan results use workspace notifications.",
+    "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.2.61/demolition-demolition-0.2.61-win-x64.exe",
+    "patches": [
+      {
+        "kind": "patch",
+        "baseVersion": "0.2.60",
+        "baseManifestSHA256": "022444b6246973bc2f9cb6b1fb5c7651173d83602bd603c0c44081c496563a35",
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.2.61/demolition-demolition-0.2.61-from-0.2.60-patch-win-x64.exe",
+        "sha256": "818a21db5ee1c68e8e92c20556d96c130a9dbb8980ce273688a47fa3e1f9eff3",
+        "size": 793271
+      },
+      {
+        "kind": "patch",
+        "baseVersion": "0.2.59",
+        "baseManifestSHA256": "21fb6b0f5c58db7ac69a82bfba4576f343582869050644449c6be8e3c59358c6",
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.2.61/demolition-demolition-0.2.61-from-0.2.59-patch-win-x64.exe",
+        "sha256": "16ffb325157427ff6a0cc8dd0500b3e8376ea32e1dfa7e9405585638511fd19e",
+        "size": 801336
+      },
+      {
+        "kind": "patch",
+        "baseVersion": "0.2.58",
+        "baseManifestSHA256": "6803a7d3fd3fad96f4751bc45e0b108f00eaef3ad85c252514c8ee191a5afb4c",
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.2.61/demolition-demolition-0.2.61-from-0.2.58-patch-win-x64.exe",
+        "sha256": "a75a1a75dbbbdfeeee1a7029b4f4eb05c4a19aadf0a5b5d98844e98fe0f70b98",
+        "size": 836980
+      },
+      {
+        "kind": "patch",
+        "baseVersion": "0.2.57",
+        "baseManifestSHA256": "f3772bcab0fb03e9b0d39f5681fe977dce1adcdd6c96c666c4e970f364c319bf",
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.2.61/demolition-demolition-0.2.61-from-0.2.57-patch-win-x64.exe",
+        "sha256": "438d39393a5f7b51f43fc6b125a37fc9f7d1e08f0f3346dcea051613b14f77a2",
+        "size": 845939
+      },
+      {
+        "kind": "patch",
+        "baseVersion": "0.2.56",
+        "baseManifestSHA256": "14908cf7c6b76a4dbf4dbff7e0cf78851df1a89e8c552c4b52982e3598ba3476",
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.2.61/demolition-demolition-0.2.61-from-0.2.56-patch-win-x64.exe",
+        "sha256": "d61df815bcd99bec121369fb27976f06d25ab8c855e07b33f1093dfa1412aaed",
+        "size": 858388
+      },
+      {
+        "kind": "patch",
+        "baseVersion": "0.2.55",
+        "baseManifestSHA256": "13a5ebd164ddb20cf932209af69be3e8d72481ea4436ab4ec0a0b60568e8217f",
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.2.61/demolition-demolition-0.2.61-from-0.2.55-patch-win-x64.exe",
+        "sha256": "cad2a7fd40581750327619bc30a5521e6a4e5da8de415c46d871b8861a44f081",
+        "size": 865680
+      },
+      {
+        "kind": "patch",
+        "baseVersion": "0.2.54",
+        "baseManifestSHA256": "78550d370c4e7c8b1ff92864fc155ea61d074e4999cd30fee8b0307dae019d73",
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.2.61/demolition-demolition-0.2.61-from-0.2.54-patch-win-x64.exe",
+        "sha256": "94e1d449a573392f457893cd2a79d95b1f1f577ca39006f1a86b039e0e84b40f",
+        "size": 889162
+      },
+      {
+        "kind": "patch",
+        "baseVersion": "0.2.53",
+        "baseManifestSHA256": "af7155a3668029bf955aceee6e9792acab3464a73c334cf5f968376a65715e2a",
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.2.61/demolition-demolition-0.2.61-from-0.2.53-patch-win-x64.exe",
+        "sha256": "66fed7145e39b05548ce69a57a801d977ca003a86e9996a86be859d6769940e4",
+        "size": 891159
+      },
+      {
+        "kind": "patch",
+        "baseVersion": "0.2.52",
+        "baseManifestSHA256": "2d3f55eb4a98f48ef1d9894df69599cb22721fe18a98aaeb37d2096d77682642",
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.2.61/demolition-demolition-0.2.61-from-0.2.52-patch-win-x64.exe",
+        "sha256": "a2688a873f5ea3eebb46d4a7d7b95a0750eb7d20ab0b805705fb3fbbba28f646",
+        "size": 969117
+      },
+      {
+        "kind": "patch",
+        "baseVersion": "0.2.51",
+        "baseManifestSHA256": "0404d37b7357586881d3e1f45123114fb8ea75b6c278f144d90cae7ad3eecd57",
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.2.61/demolition-demolition-0.2.61-from-0.2.51-patch-win-x64.exe",
+        "sha256": "d56ea26a479e8eac3b08a3ccf40a2aa7e9a2afc4f92e1847629eee5344cb4f27",
+        "size": 985168
+      },
+      {
+        "kind": "patch",
+        "baseVersion": "0.2.50",
+        "baseManifestSHA256": "61ff2f4c9fa9e43ae7a799bc3245d9df6dca6318e87ceef6207f61f1466131db",
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.2.61/demolition-demolition-0.2.61-from-0.2.50-patch-win-x64.exe",
+        "sha256": "13b5cac0900f93ed3dfe744015485f7d9835e6e4bdb85ceb475b95a3a6bcb4cf",
+        "size": 991548
+      },
+      {
+        "kind": "patch",
+        "baseVersion": "0.2.49",
+        "baseManifestSHA256": "ed43eae7bff46f8c1dc12a87a53abe532b966c995fb230ba08d81d30e7750985",
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.2.61/demolition-demolition-0.2.61-from-0.2.49-patch-win-x64.exe",
+        "sha256": "0e5968cd54f32e874f60dde1478dea8dd5e3c9ed16e9d58dcbf0ab5053bbd874",
+        "size": 997990
+      },
+      {
+        "kind": "patch",
+        "baseVersion": "0.2.48",
+        "baseManifestSHA256": "1a5b720fa4de227d2e6a8a0014cdc803bb254b6cefa0ab93ac9fdeb33690d651",
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.2.61/demolition-demolition-0.2.61-from-0.2.48-patch-win-x64.exe",
+        "sha256": "fb91fdd3f85eeda7c96a2c2055319770dd2da537f359ea9385ac160529bb14e2",
+        "size": 1000243
+      },
+      {
+        "kind": "patch",
+        "baseVersion": "0.2.47",
+        "baseManifestSHA256": "9d9ef89f9f461e9e6d416a8982ebfb6c2f13aea68b1b9834dca0988a733c55e5",
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.2.61/demolition-demolition-0.2.61-from-0.2.47-patch-win-x64.exe",
+        "sha256": "19aa0ccdc7fdbb00d8befc089af9bc121d810e996674621622b2f54fb7b79ec7",
+        "size": 1004938
+      },
+      {
+        "kind": "patch",
+        "baseVersion": "0.2.46",
+        "baseManifestSHA256": "1b902be97c845d4ad980b75ab4e8500971850d34fbfbe13706ff55f1aa3d6830",
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.2.61/demolition-demolition-0.2.61-from-0.2.46-patch-win-x64.exe",
+        "sha256": "dfbcca4aa4fbd04527148092472daa06001104062432b51dfae0e733295154e4",
+        "size": 1017717
+      },
+      {
+        "kind": "patch",
+        "baseVersion": "0.2.45",
+        "baseManifestSHA256": "6404c23dbb4e55a4994ccbf240c0e9dbaaa05a432fccb651d16bb99c54e30aee",
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.2.61/demolition-demolition-0.2.61-from-0.2.45-patch-win-x64.exe",
+        "sha256": "7eebab912ad717cfa98d949500e96722e22d3b20c5891afef6ee17cee13cfc5f",
+        "size": 1020199
+      },
+      {
+        "kind": "patch",
+        "baseVersion": "0.2.44",
+        "baseManifestSHA256": "3d3f8fbfa0952e5dea745c54c446f9dc391bf546ade8381a7a5524c57b51d9c5",
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.2.61/demolition-demolition-0.2.61-from-0.2.44-patch-win-x64.exe",
+        "sha256": "5d991a2706c5e4bb950bb849ebefc0206d4af3bdab127ccec31dbb37c7da6afd",
+        "size": 1022683
+      },
+      {
+        "kind": "patch",
+        "baseVersion": "0.2.43",
+        "baseManifestSHA256": "d4b0f5a1dd6857dd1708b3f0b5a2d5d3045d8fe887a3f097edbe4de7e4100ff6",
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.2.61/demolition-demolition-0.2.61-from-0.2.43-patch-win-x64.exe",
+        "sha256": "a79d5bacd70e8fb6182172d1b287d8f571d21acd0c0f4f5b4425847752f57f1c",
+        "size": 1026061
+      },
+      {
+        "kind": "patch",
+        "baseVersion": "0.2.42",
+        "baseManifestSHA256": "2c9933c2fa1e0d4726efe5d0f762dac17bcaf1c80cfca5e8e7f860e96681dbe5",
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.2.61/demolition-demolition-0.2.61-from-0.2.42-patch-win-x64.exe",
+        "sha256": "5df1bfe8ba179f6edd9644db4a15a42e6852806a3e6937da2864143a799af8bd",
+        "size": 1033140
+      },
+      {
+        "kind": "patch",
+        "baseVersion": "0.2.41",
+        "baseManifestSHA256": "86e248e91b3b53a6f245d0ddd2bea42d1e83e5ca3d5465a8678b7e864b179dae",
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.2.61/demolition-demolition-0.2.61-from-0.2.41-patch-win-x64.exe",
+        "sha256": "b02ed0f0bc68e9c585462ec26c2330a0e9394f552bee2c6f82dac56de490167f",
+        "size": 1034571
+      }
+    ]
+  }
+}
