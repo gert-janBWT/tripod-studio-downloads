@@ -1,7 +1,5 @@
 $ErrorActionPreference = 'Stop'
-$branch = 'refs/heads/demo-060-retry-transport'
 $workspace = Join-Path $env:RUNNER_TEMP 'bwt-transfer'
-$archive = Join-Path $env:RUNNER_TEMP 'bwt-transfer.tar'
 $keyFile = Join-Path $env:RUNNER_TEMP 'bwt-transfer-private.json'
 $feed = Get-Content -Raw -LiteralPath (Join-Path $PSScriptRoot 'demo-060-feed.json') | ConvertFrom-Json
 $expected = @{}
