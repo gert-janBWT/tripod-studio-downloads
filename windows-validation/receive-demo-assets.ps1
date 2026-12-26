@@ -1,5 +1,5 @@
 $ErrorActionPreference = 'Stop'
-$branch = 'refs/heads/demo-060-encrypted-transport'
+$branch = 'refs/heads/demo-060-retry-transport'
 $workspace = Join-Path $env:RUNNER_TEMP 'bwt-transfer'
 $archive = Join-Path $env:RUNNER_TEMP 'bwt-transfer.tar'
 $keyFile = Join-Path $env:RUNNER_TEMP 'bwt-transfer-private.json'
@@ -8,23 +8,6 @@ $expected = @{}
 foreach ($entry in @($feed.release) + @($feed.release.patches)) {
     $expected[([Uri]::new($entry.url)).Segments[-1]] = $entry.sha256
 }
-
-New-Item -ItemType Directory -Force -Path $workspace | Out-Null
-$deadline = (Get-Date).AddMinutes(11)
-do {
-    $tip = git ls-remote origin $branch
-    if ($LASTEXITCODE) { throw 'Unable to find the release transfer branch' }
-    if ($tip) { break }
-    Start-Sleep -Seconds 10
-} while ((Get-Date) -lt $deadline)
-if (!$tip) { throw 'The encrypted transfer did not arrive' }
-
-git fetch --depth=1 origin $branch
-if ($LASTEXITCODE) { throw 'Unable to fetch encrypted release assets' }
-git archive --format=tar --output=$archive FETCH_HEAD transfer
-if ($LASTEXITCODE) { throw 'Unable to collect encrypted release assets' }
-tar -xf $archive -C $workspace
-if ($LASTEXITCODE) { throw 'Unable to unpack encrypted release assets' }
 
 $transfer = Join-Path $workspace 'transfer'
 $manifest = Get-Content -Raw -LiteralPath (Join-Path $transfer 'manifest.json') | ConvertFrom-Json
