@@ -1,0 +1,64 @@
+name: Validate Demolition 054 on Windows
+on:
+  push:
+    branches:
+      - demo-054-windows-validation
+permissions:
+  contents: read
+jobs:
+  receive:
+    runs-on: windows-2025
+    timeout-minutes: 18
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+      - name: Create a one-run release transfer key
+        shell: pwsh
+        run: |
+          $rsa = [System.Security.Cryptography.RSA]::Create(3072)
+          try {
+            [IO.File]::WriteAllText((Join-Path $env:RUNNER_TEMP 'bwt-transfer-public.pem'), $rsa.ExportSubjectPublicKeyInfoPem())
+            $p = $rsa.ExportParameters($true)
+            $parts = @{}
+            foreach ($name in 'Modulus','Exponent','D','P','Q','DP','DQ','InverseQ') {
+              $parts[$name] = [Convert]::ToBase64String($p.$name)
+            }
+            $parts | ConvertTo-Json -Compress | Set-Content -LiteralPath (Join-Path $env:RUNNER_TEMP 'bwt-transfer-private.json')
+          } finally {
+            $rsa.Dispose()
+          }
+      - name: Expose the public half of the transfer key
+        shell: pwsh
+        run: |
+          $branch = "demo-054-transfer-key-$env:GITHUB_RUN_ID"
+          git switch --create $branch
+          Copy-Item (Join-Path $env:RUNNER_TEMP 'bwt-transfer-public.pem') 'bwt-transfer-public.pem'
+          git add bwt-transfer-public.pem
+          git -c user.name='BWT validation' -c user.email='validation@localhost' commit -m 'Publish one-run public encryption key'
+          git push origin "HEAD:refs/heads/$branch"
+          if ($LASTEXITCODE) { throw 'Unable to publish the transfer public key' }
+          git switch --detach $env:GITHUB_SHA
+      - name: Verify the encrypted transfer and upload the draft assets
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: ./windows-validation/receive-demo-assets.ps1
+  install:
+    needs: receive
+    runs-on: windows-2025
+    timeout-minutes: 18
+    permissions:
+      contents: write
+    strategy:
+      fail-fast: false
+      matrix:
+        base: [clean, '0.2.53']
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+      - name: Verify native installer and update
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BWT_BASE_VERSION: ${{ matrix.base }}
+        run: ./windows-validation/validate-demo-bowtie.ps1
