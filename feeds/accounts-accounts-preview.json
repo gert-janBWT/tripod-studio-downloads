@@ -6,142 +6,150 @@
   "platform": "win32",
   "arch": "x64",
   "release": {
-    "version": "1.1.25",
-    "windowsVersion": "1.1.25.0",
+    "version": "1.1.26",
+    "windowsVersion": "1.1.26.0",
     "trust": "unsigned-preview",
     "kind": "full",
-    "sha256": "57de99cd4d06458bd5da0aa20bedd85e50429f3a4b9b07a3bef251c2cc0d7310",
-    "size": 210924011,
-    "notes": "Maintenance update for Tripod and Accounts on Windows.",
-    "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/accounts-accounts-1.1.25/accounts-accounts-1.1.25-win-x64.exe",
+    "sha256": "4b7c22317649a4274f84e32f71629c8f60abec3b36c53e1cf163b8286c501239",
+    "size": 210924002,
+    "notes": "The selection panel now uses matching buttons for Open text editor, Remove all connections and Detach notes.",
+    "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/accounts-accounts-1.1.26/accounts-accounts-1.1.26-win-x64.exe",
     "patches": [
+      {
+        "kind": "patch",
+        "baseVersion": "1.1.25",
+        "baseManifestSHA256": "3242afd5144cb0944b03e295dc8987706b719ad57408bcbe45ea3f55538ea1a3",
+        "size": 770489,
+        "sha256": "0e88e6f6c15949d0c6ba59cc51b153bf72320f69f0bcffad0d9c9b6375205376",
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/accounts-accounts-1.1.26/accounts-accounts-1.1.26-from-1.1.25-patch-win-x64.exe"
+      },
       {
         "kind": "patch",
         "baseVersion": "1.1.24",
         "baseManifestSHA256": "e709923ae02534c5f9d86192b05d31c69f67ce4b4f57c063ea0c93461ad52412",
-        "size": 780367,
-        "sha256": "4f38ddac91c0209d0c3f5c3ec6cad15858b5cb9e54cdb174ef56ce34ad4cbd3e",
-        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/accounts-accounts-1.1.25/accounts-accounts-1.1.25-from-1.1.24-patch-win-x64.exe"
+        "size": 780936,
+        "sha256": "40f03a03d307146cafa637724d757b98ddc05dcf8340ce12ff6831ca8eb3438e",
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/accounts-accounts-1.1.26/accounts-accounts-1.1.26-from-1.1.24-patch-win-x64.exe"
       },
       {
         "kind": "patch",
         "baseVersion": "1.1.23",
         "baseManifestSHA256": "d12bcb162e5437e86b5cb16315f8cb02871e5b0de61270dae3fb111d5147efd2",
-        "size": 958822,
-        "sha256": "6e3c5280078cee884cb4b42776be56b5d4f5cb0e89fb769b20e1e82c6fd76daa",
-        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/accounts-accounts-1.1.25/accounts-accounts-1.1.25-from-1.1.23-patch-win-x64.exe"
+        "size": 958985,
+        "sha256": "1543ee4e0c57344a508b92cd0d9bbec340e76981484c5de139e1e8ab1e5f2469",
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/accounts-accounts-1.1.26/accounts-accounts-1.1.26-from-1.1.23-patch-win-x64.exe"
       },
       {
         "kind": "patch",
         "baseVersion": "1.1.21",
         "baseManifestSHA256": "24c2aea54cf6187d2d865d41317d3ce6f1a8f032230586e95f66b1ece1f36482",
-        "size": 1063614,
-        "sha256": "7680fb8bbee49274f6dbb57b634c8371a6fd3102a1038fc29a8e5692d501ccbf",
-        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/accounts-accounts-1.1.25/accounts-accounts-1.1.25-from-1.1.21-patch-win-x64.exe"
+        "size": 1063766,
+        "sha256": "8401d5ca9a5f2ddc6b5bac7a5216eb32b7624bf578b128bffb394208cb5ec922",
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/accounts-accounts-1.1.26/accounts-accounts-1.1.26-from-1.1.21-patch-win-x64.exe"
       },
       {
         "kind": "patch",
         "baseVersion": "1.1.20",
         "baseManifestSHA256": "8a9d3924e231dc1c350113d8ee385adde5fbf242e7f6025a1db85fdbc208d009",
-        "size": 1071777,
-        "sha256": "4e92bc3a601baf4599bd98ab2b0eab36eb20f7b56362eeab7d4d2fe111aca163",
-        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/accounts-accounts-1.1.25/accounts-accounts-1.1.25-from-1.1.20-patch-win-x64.exe"
+        "size": 1071979,
+        "sha256": "5208c36a9900eaa40e3fe554363361375d39e5f734bdce55827540d768d1a28e",
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/accounts-accounts-1.1.26/accounts-accounts-1.1.26-from-1.1.20-patch-win-x64.exe"
       },
       {
         "kind": "patch",
         "baseVersion": "1.1.19",
         "baseManifestSHA256": "6e1188474a1a85c1a0cd9ee24c16ab039b59b545d872ec0d67079badfdeb3ab2",
-        "size": 1075040,
-        "sha256": "a5802a9f014134fa5dbf6d9837c8b8006c7a9963ab3fc5e13ac4b517a48a52fb",
-        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/accounts-accounts-1.1.25/accounts-accounts-1.1.25-from-1.1.19-patch-win-x64.exe"
+        "size": 1075175,
+        "sha256": "bf8ef6dbfef9425b65b6b71a696ac5dd75d48ef90e074bd3dc413a11c9a19115",
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/accounts-accounts-1.1.26/accounts-accounts-1.1.26-from-1.1.19-patch-win-x64.exe"
       },
       {
         "kind": "patch",
         "baseVersion": "1.1.18",
         "baseManifestSHA256": "b4726c86aace4320cc6be8ad58d2fb588b25f7f37a613640dbe6d76d38097cd0",
-        "size": 1283659,
-        "sha256": "f3cb7c4d92e2a4d86f441d9d90f6e8347dd1a217a05f823c7b3adc9e48d7c64e",
-        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/accounts-accounts-1.1.25/accounts-accounts-1.1.25-from-1.1.18-patch-win-x64.exe"
+        "size": 1283808,
+        "sha256": "9c7fd53daef4f9b7b5551fcc701cf43360fa071db73f684d078f4a72182d4415",
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/accounts-accounts-1.1.26/accounts-accounts-1.1.26-from-1.1.18-patch-win-x64.exe"
       },
       {
         "kind": "patch",
         "baseVersion": "1.1.17",
         "baseManifestSHA256": "b4756b8a78204481f3604a52d161e1f01e22c0333c8bfbb8c67d83202567c85e",
-        "size": 1289409,
-        "sha256": "c62fa236935bb3428f5d4466fa8b21f2025ac477bddb4e98547fe914786eed0f",
-        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/accounts-accounts-1.1.25/accounts-accounts-1.1.25-from-1.1.17-patch-win-x64.exe"
+        "size": 1289522,
+        "sha256": "4e5b259f8a52251c4bb4d5841ae8ed9361b1885e3346dec024faa182395a0324",
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/accounts-accounts-1.1.26/accounts-accounts-1.1.26-from-1.1.17-patch-win-x64.exe"
       },
       {
         "kind": "patch",
         "baseVersion": "1.1.16",
         "baseManifestSHA256": "9e0138b48aba1347eae9465136d00bbd297f8421ee56df21f110171ae6bb52c9",
-        "size": 1293070,
-        "sha256": "8b54441318b3f17e3b329f2be116651e1db8cd817c4cfd8dc26ec8b050f2666a",
-        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/accounts-accounts-1.1.25/accounts-accounts-1.1.25-from-1.1.16-patch-win-x64.exe"
+        "size": 1293217,
+        "sha256": "f2af244e70ce30c37b87515c43729d70a2580d1136f4d161a0707583e8893ed7",
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/accounts-accounts-1.1.26/accounts-accounts-1.1.26-from-1.1.16-patch-win-x64.exe"
       },
       {
         "kind": "patch",
         "baseVersion": "1.1.15",
         "baseManifestSHA256": "cb32fbfb1829f16b3d2dcb74f434d21e59bd9b89e74e14db99722261d1921ca6",
-        "size": 1295143,
-        "sha256": "d6bcb609c3e337eb1afd107f541f75a5f533d7c8ae68be317a7d0e8674145c81",
-        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/accounts-accounts-1.1.25/accounts-accounts-1.1.25-from-1.1.15-patch-win-x64.exe"
+        "size": 1295302,
+        "sha256": "ed38632ba6991f5a6050b6c42051ce3e98f46d3e5e46cdfbd2993fe376802e33",
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/accounts-accounts-1.1.26/accounts-accounts-1.1.26-from-1.1.15-patch-win-x64.exe"
       },
       {
         "kind": "patch",
         "baseVersion": "1.1.14",
         "baseManifestSHA256": "39c2fd86abe97bd6768fe1e7574878b47b94b346cd266f405cc23d6534ef9dda",
-        "size": 1317729,
-        "sha256": "86ce7ce360719680e381dc3df2e789b69b57b884d58d42a28f27d1d73b11f91c",
-        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/accounts-accounts-1.1.25/accounts-accounts-1.1.25-from-1.1.14-patch-win-x64.exe"
+        "size": 1317851,
+        "sha256": "1d014ac7389304b06b7a6e092f460c3b2c4b9dbc5405c1614d4c38d667582973",
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/accounts-accounts-1.1.26/accounts-accounts-1.1.26-from-1.1.14-patch-win-x64.exe"
       },
       {
         "kind": "patch",
         "baseVersion": "1.1.13",
         "baseManifestSHA256": "142e2529ac1e2a131687d361ef7bc3aa29fdf352db84675bd8236360ba8566fe",
-        "size": 1318130,
-        "sha256": "ae4302cb3873f0055bd2494427bde3e9be055257fc3d1432ca30f4f82825f5d9",
-        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/accounts-accounts-1.1.25/accounts-accounts-1.1.25-from-1.1.13-patch-win-x64.exe"
+        "size": 1318255,
+        "sha256": "a6484219fdbdc42d7ece2b6dfb4700349779764c36a319423e17f893f8043af2",
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/accounts-accounts-1.1.26/accounts-accounts-1.1.26-from-1.1.13-patch-win-x64.exe"
       },
       {
         "kind": "patch",
         "baseVersion": "1.1.12",
         "baseManifestSHA256": "0c719053734c226c1820458f0fc83da32c058a217a579d5873a65ca7b01dce2a",
-        "size": 1320138,
-        "sha256": "3b69886b72332c6450e6ad538f7467654d82d382c90ecf1ff778a1a7b71db3c7",
-        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/accounts-accounts-1.1.25/accounts-accounts-1.1.25-from-1.1.12-patch-win-x64.exe"
+        "size": 1320317,
+        "sha256": "a66739c44d7ce9d4b6453c24a72dadf9bd2ab88fbd2324aff13aabe4edfb96bc",
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/accounts-accounts-1.1.26/accounts-accounts-1.1.26-from-1.1.12-patch-win-x64.exe"
       },
       {
         "kind": "patch",
         "baseVersion": "1.1.11",
         "baseManifestSHA256": "15f914eb2849bb549cd0d0f30549a770e765f7aec1f538e32423c3b34ecaeaee",
-        "size": 1323870,
-        "sha256": "741ada7e3559fc24f099e4affca64c6a1dbe9b3ea7a6289aaf4dcc35ba601fd4",
-        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/accounts-accounts-1.1.25/accounts-accounts-1.1.25-from-1.1.11-patch-win-x64.exe"
+        "size": 1324036,
+        "sha256": "c5c9bb1a4cf2578c30e5e90acd346cbd3228f5996c2a3aa9228a01e0cfce9675",
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/accounts-accounts-1.1.26/accounts-accounts-1.1.26-from-1.1.11-patch-win-x64.exe"
       },
       {
         "kind": "patch",
         "baseVersion": "1.1.10",
         "baseManifestSHA256": "42341d2bee17a31d89b2b38d847cdf6095d91ebe1100d92e75aa8bc0dfb3d1eb",
-        "size": 1326698,
-        "sha256": "7b52b764e4674be2c9136ba8ce2180e541073ff0e9706de06167dac6ec428a2d",
-        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/accounts-accounts-1.1.25/accounts-accounts-1.1.25-from-1.1.10-patch-win-x64.exe"
+        "size": 1326805,
+        "sha256": "f53e85c6a3470bb8376a87c1c093670145d22367e2d66ee11362e3efe9a78ffa",
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/accounts-accounts-1.1.26/accounts-accounts-1.1.26-from-1.1.10-patch-win-x64.exe"
       },
       {
         "kind": "patch",
         "baseVersion": "1.1.9",
         "baseManifestSHA256": "31e6740a28bce8308a1bdfbab9d60ab088fc0714d10d7c6626acb68c9c14e891",
-        "size": 1326676,
-        "sha256": "5976aa1d79bf6f08f3fc2281202f2edf21d36d141dedcb847d8efaffd1a3fc9b",
-        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/accounts-accounts-1.1.25/accounts-accounts-1.1.25-from-1.1.9-patch-win-x64.exe"
+        "size": 1326790,
+        "sha256": "aada099a662a7aa77606c197c8ace5ab79ffd88b703bf250714accb96a3239e6",
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/accounts-accounts-1.1.26/accounts-accounts-1.1.26-from-1.1.9-patch-win-x64.exe"
       },
       {
         "kind": "patch",
         "baseVersion": "1.1.8",
         "baseManifestSHA256": "8b2df7d108f13755ebad83c4c1a5b41cfe708d8e81a78d68bb741b95d0c2cf1a",
-        "size": 1327008,
-        "sha256": "6c18e3aabaebb6a99914e63e584b9e73a5eb4d7bc75a5f39dfafcc2030f97762",
-        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/accounts-accounts-1.1.25/accounts-accounts-1.1.25-from-1.1.8-patch-win-x64.exe"
+        "size": 1327127,
+        "sha256": "9a5cf4489b1a4b8961441662bd2dffd731b1cc4c4ad192e1941d9fd875a5322a",
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/accounts-accounts-1.1.26/accounts-accounts-1.1.26-from-1.1.8-patch-win-x64.exe"
       }
     ]
   }
