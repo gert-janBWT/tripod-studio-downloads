@@ -1,8 +1,8 @@
 # BWT Studios Demolition
 
-## [Download BWT Studios Demolition for Windows x64](https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.2.65/demolition-demolition-0.2.65-win-x64.exe)
+## [Download BWT Studios Demolition for Windows x64](https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.2.66/demolition-demolition-0.2.66-win-x64.exe)
 
-**v2.1.065demo** · 212 MB · Windows 64-bit
+**v2.1.066demo** · 212 MB · Windows 64-bit
 
 Experimental edition with local test accounts. Keep it separate from production work.
 
@@ -13,6 +13,6 @@ This preview is unsigned. Windows SmartScreen may show a warning.
 
 SHA-256
 
-`90389646acd3fc37dd90139a2b415000611dec13143830cd3613885cbb226d1b`
+`e1c2fedf979008971aa022482ee578a6f9f0c2eb29090efdc403c5a7f2816f02`
 
 </details>
