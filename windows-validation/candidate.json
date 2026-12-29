@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "product": "demolition",
+  "edition": "demolition",
+  "channel": "preview",
+  "platform": "win32",
+  "arch": "x64",
+  "release": {
+    "version": "0.2.66",
+    "windowsVersion": "0.2.66.0",
+    "trust": "unsigned-preview",
+    "sha256": "e1c2fedf979008971aa022482ee578a6f9f0c2eb29090efdc403c5a7f2816f02",
+    "size": 212419040,
+    "notes": "Dutch account, action and editor wording. Publishers can remove an unused test licence after confirmation. The other test licences and the order history are preserved.",
+    "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.2.66/demolition-demolition-0.2.66-win-x64.exe",
+    "patches": [
+      {
+        "kind": "patch",
+        "baseVersion": "0.2.65",
+        "baseManifestSHA256": "ec58d91ffbb0e81af762ec9a4dc8da5b968caf73d669339c71eefa16b98d6953",
+        "size": 795635,
+        "sha256": "b6de3b894cc3434a2be627b4f8d4288d345148d1ccfd66b5f4fb83d2416927a7",
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.2.66/demolition-demolition-0.2.66-from-0.2.65-patch-win-x64.exe"
+      },
+      {
+        "kind": "patch",
+        "baseVersion": "0.2.64",
+        "baseManifestSHA256": "bb007c18909164df25cd80c63f3c6e1a157b742ae5cf22d9db41114f6e73c555",
+        "size": 796979,
+        "sha256": "f3ba009cd3feb266b3c43084b2356e7d9464873efe3985ffec2edc880716d526",
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.2.66/demolition-demolition-0.2.66-from-0.2.64-patch-win-x64.exe"
+      },
+      {
+        "kind": "patch",
+        "baseVersion": "0.2.63",
+        "baseManifestSHA256": "bc8a5886d6f824e49c1d038ced9381e18af05ee7063d0ed7b067d0fec8d48991",
+        "size": 848279,
+        "sha256": "f97c6204f418ecf002b750862d547947e4a27d09f58c342002aec368de8368f3",
+        "url": "https://github.com/gert-janBWT/tripod-studio-downloads/releases/download/demolition-demolition-0.2.66/demolition-demolition-0.2.66-from-0.2.63-patch-win-x64.exe"
+      }
+    ]
+  }
+}
