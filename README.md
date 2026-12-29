@@ -1,13 +1,15 @@
-# Tripod Studio downloads
+# BWT Studios
 
-Official release downloads and update information for Tripod Studio and Tripod Studio Accounts, published by Better Work Together.
+Windows downloads from Better Work Together.
 
-## Standalone update test
+## [BWT Studios Beta · Download for Windows x64](BWT-Studios-Beta)
 
-[Download the 0.5.90 updater test installer](https://github.com/gert-janBWT/tripod-studio-downloads/releases/tag/studio-standalone-0.5.90). Install this revised 0.5.90 manually once, even if you already have the earlier 0.5.90. Future standalone preview releases will be offered at startup, or through Settings → Help → Application updates.
+This is the full Tripod installer. Choose it for a new installation. Existing installations can check for updates in the app.
 
-This standalone preview is unsigned, so Windows may show a warning. Download integrity and installer identity are checked. Customer releases still require publisher certificate verification and their update feeds remain inactive.
+## Other downloads
 
-Stable and preview releases are separate. Studio, Accounts and the standalone development edition each have distinct update identities.
+- [Demolition](Demolition) is the experimental edition with local test accounts.
+- [Release history](https://github.com/gert-janBWT/tripod-studio-downloads/releases) lists previous Windows releases.
+- [Archive](archive) contains retired packaging files.
 
-This repository contains release information and distributable installers only. It does not contain the application source code, account records, investigation files or signing credentials. GitHub's automatic source archives contain only this downloads repository.
+The app reads the files in [feeds](feeds) automatically. GitHub’s source archives contain the contents of this downloads repository.
